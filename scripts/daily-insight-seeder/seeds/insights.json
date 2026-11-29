@@ -19545,5 +19545,60 @@
       "economics",
       "policy"
     ]
+  },
+  {
+    "id": "chemistry-08",
+    "title": "Matter's continuity makes every atom a traveler through time",
+    "body": "Levi traced the biography of a single carbon atom from Eocene limestone through photosynthesis, animal respiration, and human nervous tissue, demonstrating that the boundary between the living and the nonliving is a matter of arrangement rather than of substance. Carbon — the element Levi made the climax of his periodic table memoir — is chemistry's master generalist: it bonds with four partners simultaneously and forms the rings, chains, and sheets that underwrite biology's entire repertoire. Understanding matter as endlessly recycled rather than created dissolves the apparent gap between chemistry and biology, and between the deep past and the living present. What we are, at the atomic level, is rearranged history.",
+    "source": {
+      "title": "The Periodic Table",
+      "author": "Primo Levi",
+      "year": 1975
+    },
+    "tags": ["matter", "carbon cycle", "continuity"]
+  },
+  {
+    "id": "geology-14",
+    "title": "Deep time makes human history a thin film on an ancient record",
+    "body": "Hutton argued that geological processes observable today — erosion, deposition, volcanic uplift — operated in the past by the same laws and at the same rates, meaning the Earth's history could be read from its rocks without invoking catastrophes or supernatural events. The immense quantities of sediment he observed required timescales far beyond any contemporary estimate, leading him to conclude that the Earth showed 'no vestige of a beginning, no prospect of an end.' This principle of uniformitarianism restructured humanity's relationship with time: human civilization became a thin film on a deep-time record that only geology could read. It was the first empirical argument for a universe indifferent to human timescales, and it prepared the ground for Darwin.",
+    "source": {
+      "title": "Theory of the Earth",
+      "author": "James Hutton",
+      "year": 1788
+    },
+    "tags": ["deep time", "uniformitarianism", "geology"]
+  },
+  {
+    "id": "memory-12",
+    "title": "Memory reconstructs the past; it does not play it back",
+    "body": "In his Cambridge experiments, Bartlett had subjects read unfamiliar folk tales and reproduce them from memory at increasing intervals, finding that subjects consistently reshaped stories to fit their existing cultural schemas — omitting strange details, substituting familiar equivalents, and rationalizing gaps into smooth narrative. Memory, he concluded, is not a fixed record but an active, present-tense process of reconstruction guided by what the rememberer already believes and expects. This insight — that recollection is always shaped by schemas laid down before the remembered event — predated decades of experimental confirmation and laid the foundation for modern work on false memories and eyewitness unreliability. We do not recall the past so much as we rebuild it from surviving fragments.",
+    "source": {
+      "title": "Remembering: A Study in Experimental and Social Psychology",
+      "author": "F.C. Bartlett",
+      "year": 1932
+    },
+    "tags": ["memory", "schema", "reconstruction"]
+  },
+  {
+    "id": "political-10",
+    "title": "Decline forces a choice between exit and voice — and that choice shapes institutions",
+    "body": "Hirschman observed that when organizations deteriorate, members face a structural choice: leave quietly (exit) or stay and protest (voice). Exit is the economist's market signal; voice is the political scientist's instrument of reform. The balance between them determines whether declining institutions correct themselves or collapse: too easy an exit eliminates pressure on leadership to change, while total blockage of exit makes voice the only channel but can trap members in abusive relationships. Hirschman showed that the same analytical structure applies to customers abandoning brands, citizens emigrating from nations, and members leaving political parties, unifying economics and political theory around a shared typology of organizational failure and recovery.",
+    "source": {
+      "title": "Exit, Voice, and Loyalty",
+      "author": "Albert O. Hirschman",
+      "year": 1970
+    },
+    "tags": ["institutions", "organizations", "political economy"]
+  },
+  {
+    "id": "game-theory-15",
+    "title": "Coordination without communication is possible when one option stands out",
+    "body": "Schelling noticed that two strangers asked to meet in New York City with no instructions would independently converge on Grand Central Terminal at noon — not because it was optimal but because it was salient. He called such naturally prominent options focal points, and showed that rational agents in coordination games can often solve them without any communication by identifying the option that stands out by virtue of symmetry, tradition, or precedent. This discovery bridged game theory and the sociology of convention, explaining why certain norms — drive on the right, meet at the obvious landmark, default to round numbers — emerge and stabilize without explicit agreement. Social order depends as much on shared salience as on enforcement.",
+    "source": {
+      "title": "The Strategy of Conflict",
+      "author": "Thomas C. Schelling",
+      "year": 1960
+    },
+    "tags": ["coordination", "focal points", "game theory"]
   }
 ]
