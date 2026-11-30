@@ -19600,5 +19600,85 @@
       "year": 1960
     },
     "tags": ["coordination", "focal points", "game theory"]
+  },
+  {
+    "id": "anthropology-22",
+    "title": "Culture, not biology, accounts for human behavioral differences",
+    "body": "Boas spent decades dismantling the assumption that observed differences in behavior, intelligence, and social complexity reflected fixed biological hierarchies. By measuring immigrants in New York and showing that their children's skull shapes changed within a single generation, he demonstrated that the body itself is shaped by environment. What European observers labeled 'primitive' or 'civilized' were simply different historical trajectories, each coherent within its own context. This principle — that no culture is inherently superior to another, only differently adapted — became the cornerstone of modern anthropology and a foundational challenge to scientific racism.",
+    "source": {
+      "title": "The Mind of Primitive Man",
+      "author": "Franz Boas",
+      "year": 1911
+    },
+    "tags": [
+      "anthropology",
+      "culture",
+      "race",
+      "relativism"
+    ]
+  },
+  {
+    "id": "history-51",
+    "title": "Development and underdevelopment are two faces of the same process",
+    "body": "Rodney argued that Africa was not underdeveloped because of any internal deficiency — before European contact, African societies had their own dynamic trajectories of economic and political growth. Colonial trade relationships systematically extracted African resources, labor, and capital to fund European industrialization while deliberately destroying local industries that might compete with European goods. This relational analysis insists that prosperity in one part of the world has been historically connected to engineered scarcity in another — a framework that challenges any explanation of persistent poverty that looks only inward at the society itself.",
+    "source": {
+      "title": "How Europe Underdeveloped Africa",
+      "author": "Walter Rodney",
+      "year": 1972
+    },
+    "tags": [
+      "economic history",
+      "colonialism",
+      "development",
+      "africa"
+    ]
+  },
+  {
+    "id": "sociology-57",
+    "title": "Conflict within a group can strengthen rather than dissolve it",
+    "body": "Building on Georg Simmel's observation that conflict is itself a form of social association, Coser showed that struggles within a group perform important maintenance functions: they clarify group boundaries, establish the relative weight of competing interests, and release accumulated frustrations before they cause structural ruptures. A group that suppresses all internal conflict does not thereby achieve harmony — it accumulates unexpressed grievances that surface later in more destructive forms. Coser distinguished conflict over specific grievances within an accepted framework, which he called realistic conflict, from conflict that attacks the relationship's basic premises: the former is ordinary adaptive behavior, not pathology.",
+    "source": {
+      "title": "The Functions of Social Conflict",
+      "author": "Lewis Coser",
+      "year": 1956
+    },
+    "tags": [
+      "sociology",
+      "conflict",
+      "groups",
+      "social dynamics"
+    ]
+  },
+  {
+    "id": "political-11",
+    "title": "Revolutions succeed because states collapse, not because ideas win",
+    "body": "Skocpol compared the French, Russian, and Chinese revolutions and found that none of them succeeded because ideologically committed revolutionaries won popular support — they succeeded because existing states collapsed under combined pressure from international military competition and domestic class conflict, leaving power vacuums into which organized groups could move. This structural account explained why revolutions routinely devour their original leaders: once the administrative apparatus is rebuilt, its bureaucratic logic reasserts itself regardless of who nominally controls it. The implication is sobering — transforming social orders requires more than changing minds; it requires the specific structural conditions that make existing institutions unable to hold.",
+    "source": {
+      "title": "States and Social Revolutions",
+      "author": "Theda Skocpol",
+      "year": 1979
+    },
+    "tags": [
+      "political",
+      "revolution",
+      "structural analysis",
+      "history"
+    ]
+  },
+  {
+    "id": "economics-63",
+    "title": "The global economy is one system, not a collection of separate national economies",
+    "body": "Wallerstein argued that since the sixteenth century a single capitalist world-economy has linked nations through a hierarchical division of labor: core states specializing in high-skill, capital-intensive production; peripheral zones supplying raw materials and cheap labor; and a semi-periphery mediating between them. This structure persists not because peripheral nations lack industry or intelligence but because the terms of exchange systematically transfer value toward the core — just as a prosperous city district can extract wealth from its surrounding hinterland by setting the conditions of trade. Understanding why some nations remain poor while others grow rich requires this relational lens: the same mechanisms that allow wealthy regions to accumulate can simultaneously constrain the regions supplying them.",
+    "source": {
+      "title": "The Modern World-System",
+      "author": "Immanuel Wallerstein",
+      "year": 1974
+    },
+    "tags": [
+      "economics",
+      "world systems",
+      "globalization",
+      "inequality"
+    ]
   }
 ]
