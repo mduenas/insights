@@ -19555,7 +19555,11 @@
       "author": "Primo Levi",
       "year": 1975
     },
-    "tags": ["matter", "carbon cycle", "continuity"]
+    "tags": [
+      "matter",
+      "carbon cycle",
+      "continuity"
+    ]
   },
   {
     "id": "geology-14",
@@ -19566,7 +19570,11 @@
       "author": "James Hutton",
       "year": 1788
     },
-    "tags": ["deep time", "uniformitarianism", "geology"]
+    "tags": [
+      "deep time",
+      "uniformitarianism",
+      "geology"
+    ]
   },
   {
     "id": "memory-12",
@@ -19577,7 +19585,11 @@
       "author": "F.C. Bartlett",
       "year": 1932
     },
-    "tags": ["memory", "schema", "reconstruction"]
+    "tags": [
+      "memory",
+      "schema",
+      "reconstruction"
+    ]
   },
   {
     "id": "political-10",
@@ -19588,7 +19600,11 @@
       "author": "Albert O. Hirschman",
       "year": 1970
     },
-    "tags": ["institutions", "organizations", "political economy"]
+    "tags": [
+      "institutions",
+      "organizations",
+      "political economy"
+    ]
   },
   {
     "id": "game-theory-15",
@@ -19599,7 +19615,11 @@
       "author": "Thomas C. Schelling",
       "year": 1960
     },
-    "tags": ["coordination", "focal points", "game theory"]
+    "tags": [
+      "coordination",
+      "focal points",
+      "game theory"
+    ]
   },
   {
     "id": "anthropology-22",
@@ -19679,6 +19699,86 @@
       "world systems",
       "globalization",
       "inequality"
+    ]
+  },
+  {
+    "id": "action-19",
+    "title": "Freedom lives in play",
+    "body": "Schiller argued that humans are only fully human when they play — when the play drive (Spieltrieb) harmonizes the competing demands of reason and sensation. Play is not trivial recreation but the condition under which freedom and beauty become possible simultaneously. Only through aesthetic play can we escape the coercion of both blind impulse and abstract duty.",
+    "source": {
+      "title": "On the Aesthetic Education of Man",
+      "author": "Friedrich Schiller",
+      "year": 1795
+    },
+    "tags": [
+      "freedom",
+      "play",
+      "aesthetics",
+      "philosophy"
+    ]
+  },
+  {
+    "id": "learning-25",
+    "title": "Growth lives at the edge of ability",
+    "body": "Vygotsky identified the zone of proximal development as the gap between what a learner can achieve independently and what they can achieve with skilled guidance. This zone — not the tasks already mastered — is where genuine learning takes place. A good teacher works perpetually at the frontier of the learner's current ability, keeping them in productive challenge rather than comfortable repetition.",
+    "source": {
+      "title": "Mind in Society: The Development of Higher Psychological Processes",
+      "author": "Lev Vygotsky",
+      "year": 1978
+    },
+    "tags": [
+      "learning",
+      "development",
+      "teaching",
+      "psychology"
+    ]
+  },
+  {
+    "id": "linguistics-25",
+    "title": "Language shapes the world we inhabit",
+    "body": "Sapir showed that no two languages carve up reality in the same way: different grammars and vocabularies impose different structures on experience. Language is not merely a naming device attached to a pre-given world; it is itself a means of orienting and classifying that world. The world of experience is to a large extent built up on the language habits of the community.",
+    "source": {
+      "title": "Language: An Introduction to the Study of Speech",
+      "author": "Edward Sapir",
+      "year": 1921
+    },
+    "tags": [
+      "language",
+      "cognition",
+      "culture",
+      "perception"
+    ]
+  },
+  {
+    "id": "physics-14",
+    "title": "Meaning requires a method of measurement",
+    "body": "Bridgman's operationalist principle holds that the meaning of any scientific concept is precisely the set of operations used to test or measure it. Abstract terms that cannot be tied to concrete procedures are scientifically empty. This forced physicists to re-examine concepts like simultaneity and length, revealing hidden assumptions in classical science and enabling cleaner, more testable theories.",
+    "source": {
+      "title": "The Logic of Modern Physics",
+      "author": "Percy W. Bridgman",
+      "year": 1927
+    },
+    "tags": [
+      "science",
+      "measurement",
+      "epistemology",
+      "physics"
+    ]
+  },
+  {
+    "id": "music-27",
+    "title": "Listening has layers most people never reach",
+    "body": "Copland distinguished three planes on which we simultaneously hear music: the sensuous plane (sheer pleasure of sound), the expressive plane (emotional or atmospheric content), and the sheerly musical plane (melodies, rhythms, harmonies as formal structures). Most listeners remain fixed on the first two planes. Fully conscious listening means moving fluidly across all three at once, attending to both feeling and form.",
+    "source": {
+      "title": "What to Listen for in Music",
+      "author": "Aaron Copland",
+      "year": 1939
+    },
+    "tags": [
+      "music",
+      "listening",
+      "perception",
+      "aesthetics"
     ]
   }
 ]
