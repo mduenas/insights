@@ -19780,5 +19780,85 @@
       "perception",
       "aesthetics"
     ]
-  }
+  },
+  {
+  "id": "medicine-16",
+  "title": "Stability is an active achievement, not a passive condition",
+  "body": "Walter B. Cannon coined the term 'homeostasis' to describe the body's remarkable ability to maintain equilibrium through continuous, coordinated adjustment. The steady state we call health is not the absence of disturbance but the ongoing intelligent response to it — blood sugar, temperature, and fluid balance all held within narrow ranges by systems that monitor and correct. What appears as stillness is in fact ceaseless labor. Any complex system worth trusting works the same way: not by resisting change but by responding to it faster than the change can accumulate.",
+  "source": {
+    "title": "The Wisdom of the Body",
+    "author": "Walter B. Cannon",
+    "year": 1932
+  },
+  "tags": [
+    "medicine",
+    "systems",
+    "biology",
+    "balance"
+  ]
+},
+  {
+  "id": "economics-64",
+  "title": "Rights without function become a form of parasitism",
+  "body": "R.H. Tawney drew a sharp distinction between property that enables a person to perform a useful social function and property that merely yields income without any corresponding obligation. When wealth accumulates without connection to work or contribution, the moral basis of a community erodes. An acquisitive society, Tawney argued, asks only what a person can gain; a functional society asks what a person can give. The difference between the two is the difference between a community organized around rights and one organized around purposes.",
+  "source": {
+    "title": "The Acquisitive Society",
+    "author": "R.H. Tawney",
+    "year": 1920
+  },
+  "tags": [
+    "economics",
+    "ethics",
+    "society",
+    "values"
+  ]
+},
+  {
+  "id": "literature-70",
+  "title": "Intelligence without self-knowledge becomes a source of error",
+  "body": "Emma Woodhouse is introduced as 'handsome, clever, and rich' — but Austen's irony is instantaneous. Emma reads other people with genuine acuity while remaining entirely blind to her own feelings, motivations, and projections. Her mistakes are not failures of intelligence; they are failures that intelligence enables, by giving her confidence she has not earned through honest self-examination. Austen suggests that clever people are often the most thoroughly deceived, because they are most practiced at constructing convincing explanations — including explanations of themselves.",
+  "source": {
+    "title": "Emma",
+    "author": "Jane Austen",
+    "year": 1815
+  },
+  "tags": [
+    "literature",
+    "self-knowledge",
+    "psychology",
+    "fiction"
+  ]
+},
+  {
+  "id": "ecology-33",
+  "title": "No organism can be understood apart from its relationships",
+  "body": "When Ernst Haeckel coined the word 'ecology' in 1866, he was doing more than naming a new discipline — he was insisting that the organism and its environment must be studied as a single, indivisible system. No creature exists independently of the conditions that sustain it, the competitors that pressure it, or the partners that enable it. What we call a living thing is always also a living relationship. The science Haeckel named is, at its core, a science of context: the study of what any living thing means in relation to everything else.",
+  "source": {
+    "title": "Generelle Morphologie der Organismen",
+    "author": "Ernst Haeckel",
+    "year": 1866
+  },
+  "tags": [
+    "ecology",
+    "biology",
+    "systems",
+    "nature"
+  ]
+},
+  {
+  "id": "ethics-21",
+  "title": "Ethics begins where the circle of concern stops shrinking",
+  "body": "Albert Schweitzer arrived at his central concept while traveling on the Congo River in 1915: the phrase 'reverence for life' came to him as the simplest possible statement of what any genuine ethics must require. A moral framework that counts only human suffering misses the deeper truth that the will to live is universal. To be ethical — in Schweitzer's sense — means treating the preservation and promotion of life as the supreme good, wherever life is found. Every extension of our moral concern, he argued, is not sentiment but logic: the same principle that protects us protects everything that lives.",
+  "source": {
+    "title": "The Philosophy of Civilization",
+    "author": "Albert Schweitzer",
+    "year": 1923
+  },
+  "tags": [
+    "ethics",
+    "philosophy",
+    "nature",
+    "values"
+  ]
+}
 ]
