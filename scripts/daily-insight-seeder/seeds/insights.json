@@ -19861,4 +19861,85 @@
     "values"
   ]
 }
+,
+  {
+    "id": "political-theory-08",
+    "title": "Two kinds of freedom point in different directions",
+    "body": "Berlin distinguished negative liberty — freedom from interference by others — from positive liberty — freedom to realize one's own capacities and goals. While negative liberty demands that we leave people alone, positive liberty demands that people be enabled to act. These two ideals are genuinely distinct and can conflict: a state that removes obstacles to self-realization may inevitably restrict the zone of non-interference that negative liberty protects. Recognizing the tension keeps political thought honest and resistant to ideological shortcuts.",
+    "source": {
+      "title": "Two Concepts of Liberty",
+      "author": "Isaiah Berlin",
+      "year": 1958
+    },
+    "tags": [
+      "freedom",
+      "liberty",
+      "political philosophy",
+      "ethics"
+    ]
+  },
+  {
+    "id": "anthropology-23",
+    "title": "Culture is a web of significance we ourselves have spun",
+    "body": "Geertz argued that the purpose of ethnography is thick description: not merely recording what people do, but interpreting the layered meanings, intentions, and social codes that make an action intelligible within its context. A wink and an involuntary eye-twitch look identical on the surface; only thick description can reveal which is which — and why it matters. This approach treats culture not as a force shaping behavior from outside but as a text to be read, one that always requires the interpreter's active participation. Good anthropology, like good reading, cannot be automated.",
+    "source": {
+      "title": "The Interpretation of Cultures",
+      "author": "Clifford Geertz",
+      "year": 1973
+    },
+    "tags": [
+      "culture",
+      "anthropology",
+      "meaning",
+      "interpretation"
+    ]
+  },
+  {
+    "id": "law-20",
+    "title": "Every rule has a penumbra where the law runs out",
+    "body": "Hart showed that legal rules have a core of settled application and a penumbra of uncertainty where reasonable people disagree. No legislature can anticipate every future case; language is inherently open-textured, and cases at the edges require judges to exercise genuine discretion rather than simply apply pre-existing law. This is not a defect to be corrected but an ineliminable feature of any system of general rules applied to an open future. Recognizing where discretion lives prevents both mechanical jurisprudence and the opposite error of treating all law as politics.",
+    "source": {
+      "title": "The Concept of Law",
+      "author": "H.L.A. Hart",
+      "year": 1961
+    },
+    "tags": [
+      "law",
+      "language",
+      "interpretation",
+      "jurisprudence"
+    ]
+  },
+  {
+    "id": "geography-13",
+    "title": "Geography shaped the winners before the game began",
+    "body": "Diamond distinguished the proximate causes of historical outcomes — conquest, technological advantage, disease — from their ultimate causes rooted in geography: the orientation of continents, the distribution of domesticable plants and animals, and the shape of landmasses affecting the spread of innovations. Eurasia's east-west axis allowed crops and livestock adapted to similar latitudes to diffuse rapidly across a vast landmass; the Americas' north-south axis imposed climate barriers that slowed diffusion. This framework explains not which peoples were more capable, but why some regions had a ten-thousand-year head start in the conditions that build complex civilizations.",
+    "source": {
+      "title": "Guns, Germs, and Steel",
+      "author": "Jared Diamond",
+      "year": 1997
+    },
+    "tags": [
+      "geography",
+      "history",
+      "civilization",
+      "causation"
+    ]
+  },
+  {
+    "id": "neuroscience-24",
+    "title": "Feelings are not the enemies of reason but its instrument",
+    "body": "Damasio's research on patients with damage to the ventromedial prefrontal cortex — individuals who could reason clearly but could not feel — showed that emotion is not opposed to rational decision-making but is essential to it. Without somatic markers (bodily signals that tag remembered outcomes with emotional valence), patients became pathologically indecisive or made catastrophically bad choices, even while scoring normally on standard intelligence tests. Feelings rapidly narrow the decision space before deliberate reasoning begins, acting as a heuristic filter that makes complex choice tractable. The claim that good decisions require cold rationality gets the neuroscience exactly backwards.",
+    "source": {
+      "title": "Descartes' Error",
+      "author": "Antonio Damasio",
+      "year": 1994
+    },
+    "tags": [
+      "emotion",
+      "decision-making",
+      "neuroscience",
+      "rationality"
+    ]
+  }
 ]
