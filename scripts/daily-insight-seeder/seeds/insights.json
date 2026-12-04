@@ -19782,86 +19782,85 @@
     ]
   },
   {
-  "id": "medicine-16",
-  "title": "Stability is an active achievement, not a passive condition",
-  "body": "Walter B. Cannon coined the term 'homeostasis' to describe the body's remarkable ability to maintain equilibrium through continuous, coordinated adjustment. The steady state we call health is not the absence of disturbance but the ongoing intelligent response to it — blood sugar, temperature, and fluid balance all held within narrow ranges by systems that monitor and correct. What appears as stillness is in fact ceaseless labor. Any complex system worth trusting works the same way: not by resisting change but by responding to it faster than the change can accumulate.",
-  "source": {
-    "title": "The Wisdom of the Body",
-    "author": "Walter B. Cannon",
-    "year": 1932
+    "id": "medicine-16",
+    "title": "Stability is an active achievement, not a passive condition",
+    "body": "Walter B. Cannon coined the term 'homeostasis' to describe the body's remarkable ability to maintain equilibrium through continuous, coordinated adjustment. The steady state we call health is not the absence of disturbance but the ongoing intelligent response to it — blood sugar, temperature, and fluid balance all held within narrow ranges by systems that monitor and correct. What appears as stillness is in fact ceaseless labor. Any complex system worth trusting works the same way: not by resisting change but by responding to it faster than the change can accumulate.",
+    "source": {
+      "title": "The Wisdom of the Body",
+      "author": "Walter B. Cannon",
+      "year": 1932
+    },
+    "tags": [
+      "medicine",
+      "systems",
+      "biology",
+      "balance"
+    ]
   },
-  "tags": [
-    "medicine",
-    "systems",
-    "biology",
-    "balance"
-  ]
-},
   {
-  "id": "economics-64",
-  "title": "Rights without function become a form of parasitism",
-  "body": "R.H. Tawney drew a sharp distinction between property that enables a person to perform a useful social function and property that merely yields income without any corresponding obligation. When wealth accumulates without connection to work or contribution, the moral basis of a community erodes. An acquisitive society, Tawney argued, asks only what a person can gain; a functional society asks what a person can give. The difference between the two is the difference between a community organized around rights and one organized around purposes.",
-  "source": {
-    "title": "The Acquisitive Society",
-    "author": "R.H. Tawney",
-    "year": 1920
+    "id": "economics-64",
+    "title": "Rights without function become a form of parasitism",
+    "body": "R.H. Tawney drew a sharp distinction between property that enables a person to perform a useful social function and property that merely yields income without any corresponding obligation. When wealth accumulates without connection to work or contribution, the moral basis of a community erodes. An acquisitive society, Tawney argued, asks only what a person can gain; a functional society asks what a person can give. The difference between the two is the difference between a community organized around rights and one organized around purposes.",
+    "source": {
+      "title": "The Acquisitive Society",
+      "author": "R.H. Tawney",
+      "year": 1920
+    },
+    "tags": [
+      "economics",
+      "ethics",
+      "society",
+      "values"
+    ]
   },
-  "tags": [
-    "economics",
-    "ethics",
-    "society",
-    "values"
-  ]
-},
   {
-  "id": "literature-70",
-  "title": "Intelligence without self-knowledge becomes a source of error",
-  "body": "Emma Woodhouse is introduced as 'handsome, clever, and rich' — but Austen's irony is instantaneous. Emma reads other people with genuine acuity while remaining entirely blind to her own feelings, motivations, and projections. Her mistakes are not failures of intelligence; they are failures that intelligence enables, by giving her confidence she has not earned through honest self-examination. Austen suggests that clever people are often the most thoroughly deceived, because they are most practiced at constructing convincing explanations — including explanations of themselves.",
-  "source": {
-    "title": "Emma",
-    "author": "Jane Austen",
-    "year": 1815
+    "id": "literature-70",
+    "title": "Intelligence without self-knowledge becomes a source of error",
+    "body": "Emma Woodhouse is introduced as 'handsome, clever, and rich' — but Austen's irony is instantaneous. Emma reads other people with genuine acuity while remaining entirely blind to her own feelings, motivations, and projections. Her mistakes are not failures of intelligence; they are failures that intelligence enables, by giving her confidence she has not earned through honest self-examination. Austen suggests that clever people are often the most thoroughly deceived, because they are most practiced at constructing convincing explanations — including explanations of themselves.",
+    "source": {
+      "title": "Emma",
+      "author": "Jane Austen",
+      "year": 1815
+    },
+    "tags": [
+      "literature",
+      "self-knowledge",
+      "psychology",
+      "fiction"
+    ]
   },
-  "tags": [
-    "literature",
-    "self-knowledge",
-    "psychology",
-    "fiction"
-  ]
-},
   {
-  "id": "ecology-33",
-  "title": "No organism can be understood apart from its relationships",
-  "body": "When Ernst Haeckel coined the word 'ecology' in 1866, he was doing more than naming a new discipline — he was insisting that the organism and its environment must be studied as a single, indivisible system. No creature exists independently of the conditions that sustain it, the competitors that pressure it, or the partners that enable it. What we call a living thing is always also a living relationship. The science Haeckel named is, at its core, a science of context: the study of what any living thing means in relation to everything else.",
-  "source": {
-    "title": "Generelle Morphologie der Organismen",
-    "author": "Ernst Haeckel",
-    "year": 1866
+    "id": "ecology-33",
+    "title": "No organism can be understood apart from its relationships",
+    "body": "When Ernst Haeckel coined the word 'ecology' in 1866, he was doing more than naming a new discipline — he was insisting that the organism and its environment must be studied as a single, indivisible system. No creature exists independently of the conditions that sustain it, the competitors that pressure it, or the partners that enable it. What we call a living thing is always also a living relationship. The science Haeckel named is, at its core, a science of context: the study of what any living thing means in relation to everything else.",
+    "source": {
+      "title": "Generelle Morphologie der Organismen",
+      "author": "Ernst Haeckel",
+      "year": 1866
+    },
+    "tags": [
+      "ecology",
+      "biology",
+      "systems",
+      "nature"
+    ]
   },
-  "tags": [
-    "ecology",
-    "biology",
-    "systems",
-    "nature"
-  ]
-},
   {
-  "id": "ethics-21",
-  "title": "Ethics begins where the circle of concern stops shrinking",
-  "body": "Albert Schweitzer arrived at his central concept while traveling on the Congo River in 1915: the phrase 'reverence for life' came to him as the simplest possible statement of what any genuine ethics must require. A moral framework that counts only human suffering misses the deeper truth that the will to live is universal. To be ethical — in Schweitzer's sense — means treating the preservation and promotion of life as the supreme good, wherever life is found. Every extension of our moral concern, he argued, is not sentiment but logic: the same principle that protects us protects everything that lives.",
-  "source": {
-    "title": "The Philosophy of Civilization",
-    "author": "Albert Schweitzer",
-    "year": 1923
+    "id": "ethics-21",
+    "title": "Ethics begins where the circle of concern stops shrinking",
+    "body": "Albert Schweitzer arrived at his central concept while traveling on the Congo River in 1915: the phrase 'reverence for life' came to him as the simplest possible statement of what any genuine ethics must require. A moral framework that counts only human suffering misses the deeper truth that the will to live is universal. To be ethical — in Schweitzer's sense — means treating the preservation and promotion of life as the supreme good, wherever life is found. Every extension of our moral concern, he argued, is not sentiment but logic: the same principle that protects us protects everything that lives.",
+    "source": {
+      "title": "The Philosophy of Civilization",
+      "author": "Albert Schweitzer",
+      "year": 1923
+    },
+    "tags": [
+      "ethics",
+      "philosophy",
+      "nature",
+      "values"
+    ]
   },
-  "tags": [
-    "ethics",
-    "philosophy",
-    "nature",
-    "values"
-  ]
-}
-,
   {
     "id": "political-theory-08",
     "title": "Two kinds of freedom point in different directions",
@@ -19940,6 +19939,81 @@
       "decision-making",
       "neuroscience",
       "rationality"
+    ]
+  },
+  {
+    "id": "music-28",
+    "title": "The soundscape is a civic space",
+    "body": "R. Murray Schafer coined the term \"soundscape\" to describe the acoustic environment as a whole — natural, urban, and human-made sounds together forming an auditory landscape. He distinguished between \"hi-fi\" soundscapes, where individual sounds remain clear and meaningful, and the \"lo-fi\" noise-saturated environments of industrial civilization. For Schafer, acoustic design is not merely aesthetic but ethical: the sounds we allow in our shared spaces reveal what a society values and how it treats its members.",
+    "source": {
+      "title": "The Soundscape: Our Sonic Environment and the Tuning of the World",
+      "author": "R. Murray Schafer",
+      "year": 1977
+    },
+    "tags": [
+      "listening",
+      "environment",
+      "design"
+    ]
+  },
+  {
+    "id": "geography-14",
+    "title": "Paths are records of collective decisions",
+    "body": "Robert Macfarlane observes that ancient footpaths are not merely physical routes but accumulated records of human choice — each deviation around a bog or toward a water source encoded into the earth by countless predecessors. Walking an old way means following a line of collective intelligence that may predate written language. This intimate relationship between landscape and mind suggests that our surroundings are not passive backdrops but active participants in how we think and who we become.",
+    "source": {
+      "title": "The Old Ways: A Journey on Foot",
+      "author": "Robert Macfarlane",
+      "year": 2012
+    },
+    "tags": [
+      "walking",
+      "landscape",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "political-theory-09",
+    "title": "Possessive individualism is liberalism's hidden premise",
+    "body": "C.B. Macpherson argued that the liberal political tradition from Hobbes to Locke rested on an unexamined premise: that the individual is the sole proprietor of their own person and capacities, owing nothing to society for them. This \"possessive individualism\" made market relations the natural model for all social relationships. By treating the self as fundamentally a form of private property, it embedded economic assumptions so deeply into political thought that critiques of market society could be framed as attacks on freedom itself.",
+    "source": {
+      "title": "The Political Theory of Possessive Individualism: Hobbes to Locke",
+      "author": "C.B. Macpherson",
+      "year": 1962
+    },
+    "tags": [
+      "liberalism",
+      "property",
+      "individualism"
+    ]
+  },
+  {
+    "id": "science-62",
+    "title": "Facts are created inside thought collectives",
+    "body": "Ludwik Fleck proposed that scientific facts do not exist independently but emerge within \"thought collectives\" — communities sharing a \"thought style\" that determines what can be observed, what counts as evidence, and what questions can even be asked. A scientist trained in one tradition may literally fail to perceive what another tradition takes as obvious. Written decades before Kuhn's paradigm shifts, Fleck's insight suggests that scientific knowledge is always situated within social and historical contexts that are mostly invisible to those inside them.",
+    "source": {
+      "title": "Genesis and Development of a Scientific Fact",
+      "author": "Ludwik Fleck",
+      "year": 1935
+    },
+    "tags": [
+      "epistemology",
+      "science",
+      "community"
+    ]
+  },
+  {
+    "id": "complexity-13",
+    "title": "Complex order needs no central designer",
+    "body": "Melanie Mitchell explains that complex adaptive systems — from ant colonies to immune systems to economies — generate sophisticated, apparently purposeful behavior without any central controller or master blueprint. Each individual component follows simple local rules, yet the aggregate produces patterns and solutions that no single agent planned. This principle inverts the intuitive assumption that complexity requires intelligence at the top, suggesting instead that high-level order can be an emergent property of low-level interactions.",
+    "source": {
+      "title": "Complexity: A Guided Tour",
+      "author": "Melanie Mitchell",
+      "year": 2009
+    },
+    "tags": [
+      "emergence",
+      "systems",
+      "self-organization"
     ]
   }
 ]
