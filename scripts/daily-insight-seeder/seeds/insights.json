@@ -20015,5 +20015,80 @@
       "systems",
       "self-organization"
     ]
+  },
+  {
+    "id": "music-29",
+    "title": "Hearing music means hearing intentional movement",
+    "body": "Scruton argued that when we listen to music, we do not merely process acoustic vibrations — we hear a kind of imaginary motion, a voice that rises and falls, tensions that resolve. This acousmatic experience imposes an intentional grid on pure sound, transforming noise into meaning. The pleasure of music arises precisely because we experience it as gesture, not mechanics: we follow a melody the way we follow a conversation.",
+    "source": {
+      "title": "The Aesthetics of Music",
+      "author": "Roger Scruton",
+      "year": 1997
+    },
+    "tags": [
+      "aesthetics",
+      "listening",
+      "attention"
+    ]
+  },
+  {
+    "id": "geology-15",
+    "title": "The continents drift — their shapes remember their union",
+    "body": "Wegener observed that the opposing coastlines of Africa and South America fit together like puzzle pieces, and that identical fossil species and geological strata appeared on continents now separated by thousands of miles of ocean. He proposed that all landmasses were once united in a single supercontinent — Pangaea — that slowly broke apart and drifted to present positions. Rejected by most geologists in his lifetime, his hypothesis became the foundation of plate tectonics, one of the great unifying theories of Earth science.",
+    "source": {
+      "title": "The Origin of Continents and Oceans",
+      "author": "Alfred Wegener",
+      "year": 1915
+    },
+    "tags": [
+      "earth",
+      "geology",
+      "discovery"
+    ]
+  },
+  {
+    "id": "time-15",
+    "title": "The clock, not the steam engine, is the key machine of modernity",
+    "body": "Mumford argued that the fundamental transformation of industrial civilization was not mechanical power but the mechanization of time itself. The monastery clock, originally invented to synchronize prayer, introduced the idea of time as a uniform, divisible, and sellable commodity — separating duration from lived experience. Before factories could coordinate labor, before capitalism could price it, human life had to be remade in the image of the clock: segmented, standardized, and accounted for.",
+    "source": {
+      "title": "Technics and Civilization",
+      "author": "Lewis Mumford",
+      "year": 1934
+    },
+    "tags": [
+      "technology",
+      "time",
+      "civilization"
+    ]
+  },
+  {
+    "id": "pragmatism-15",
+    "title": "Facts and values are inextricably entangled",
+    "body": "Putnam challenged the positivist assumption that factual descriptions and value judgments belong to entirely separate realms. Many of our central concepts — 'cruel,' 'just,' 'courageous' — are simultaneously descriptive and evaluative: you cannot apply them without both reporting and appraising. The sharp fact/value distinction, he argued, is itself a contested philosophical stance, not a neutral observation about how language works. Pragmatism rejects this dichotomy, insisting that inquiry always involves values, and that values can be rationally assessed.",
+    "source": {
+      "title": "Pragmatism: An Open Question",
+      "author": "Hilary Putnam",
+      "year": 1995
+    },
+    "tags": [
+      "epistemology",
+      "ethics",
+      "language"
+    ]
+  },
+  {
+    "id": "mindset-18",
+    "title": "Every moment of choice sets safety against growth",
+    "body": "Maslow described human life as a continuous tension between two sets of forces: those that pull toward safety, familiarity, and defense, and those that pull toward growth, discovery, and self-actualization. At every significant choice, one or the other set prevails. Development is not inevitable — it requires repeated decisions in favor of growth over comfort. Maslow called this the basic dynamic of growth, and argued that the courage to choose growth, accumulated across a lifetime, is what distinguishes a fully realized human being.",
+    "source": {
+      "title": "Toward a Psychology of Being",
+      "author": "Abraham Maslow",
+      "year": 1962
+    },
+    "tags": [
+      "growth",
+      "psychology",
+      "self-actualization"
+    ]
   }
 ]
