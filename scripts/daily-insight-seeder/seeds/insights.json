@@ -20172,5 +20172,85 @@
       "purpose",
       "complexity"
     ]
-  }
+  },
+  {
+  "id": "science-63",
+  "title": "Disease follows patterns that careful mapping reveals",
+  "body": "John Snow's investigation of the 1854 Broad Street cholera outbreak was a methodological breakthrough: by plotting every cholera death in London's Soho district onto a map and correlating locations with water sources, he identified a contaminated public pump as the vector decades before germ theory provided a biological explanation. His approach demonstrated that systematic spatial observation of a disease's distribution could identify its cause even without understanding its mechanism — that the pattern of suffering encodes information about what produced it. Snow persuaded local authorities to disable the Broad Street pump, the epidemic abated, and his subsequent report established the foundation of epidemiology as a discipline: the science of inferring causes from population-level patterns.",
+  "source": {
+    "title": "On the Mode of Communication of Cholera",
+    "author": "John Snow",
+    "year": 1855
+  },
+  "tags": [
+    "epidemiology",
+    "data",
+    "public health",
+    "observation"
+  ]
+},
+  {
+  "id": "biology-43",
+  "title": "What you become in life cannot be passed to your children",
+  "body": "Weismann proposed that the body's hereditary material — the germ plasm, carried in reproductive cells — is physically separated from and insulated against whatever changes occur in somatic (body) cells throughout an organism's lifetime. No matter how a giraffe uses its neck, that experience cannot rewrite the instructions in its eggs or sperm; the germ line is a continuous thread from one generation to the next, unaffected by the body it passes through. This 'Weismann barrier' refuted Lamarckian inheritance of acquired characteristics and cleared theoretical ground for Mendelian genetics to explain heredity without experience-based modification. It anticipates the central dogma of molecular biology: information flows from nucleic acid to protein, never back.",
+  "source": {
+    "title": "The Germ-Plasm: A Theory of Heredity",
+    "author": "August Weismann",
+    "year": 1892
+  },
+  "tags": [
+    "heredity",
+    "genetics",
+    "evolution",
+    "biology"
+  ]
+},
+  {
+  "id": "history-52",
+  "title": "They make a desert and call it peace",
+  "body": "Tacitus, writing his biography of Agricola in 98 CE, placed in the mouth of the British chieftain Calgacus a speech that cut through the ideology of Roman conquest: 'They make a desert and call it peace.' Even if the words were invented — as Roman biographical convention allowed — the critique they expressed was Tacitus' own: that empire rested on destruction dressed in civilizing language, that the vocabulary of order and law could mask domination and devastation. The phrase has reverberated through two millennia because it names something essential about how power represents itself — how the elimination of resistance gets narrated as the achievement of stability. Tacitus, writing under an emperor whose power he could not challenge directly, used the voice of Rome's enemies to speak the truths its citizens would not say to themselves.",
+  "source": {
+    "title": "Agricola",
+    "author": "Tacitus",
+    "year": 98
+  },
+  "tags": [
+    "imperialism",
+    "power",
+    "rhetoric",
+    "history"
+  ]
+},
+  {
+  "id": "anthropology-24",
+  "title": "To understand another civilization, suspend your own categories",
+  "body": "Al-Biruni traveled to India in the early eleventh century and produced in his Indica a systematic study of Indian religion, philosophy, mathematics, and social practice unprecedented in its methodological self-consciousness: he explicitly warned the reader that understanding another civilization required suspending the assumption that one's own categories were universal. He learned Sanskrit in order to read primary sources, translated passages directly for the reader, and noted carefully when Indian concepts had no Arabic equivalent and when familiar terms would mislead. Rather than condemning practices that conflicted with Islamic belief, he described them from the inside with a detachment he explicitly theorized. This attitude — that genuine understanding requires temporarily inhabiting another framework — anticipates the core method of modern comparative anthropology by eight centuries.",
+  "source": {
+    "title": "Kitab fi Tahqiq ma lil-Hind",
+    "author": "al-Biruni",
+    "year": 1030
+  },
+  "tags": [
+    "anthropology",
+    "comparison",
+    "method",
+    "understanding"
+  ]
+},
+  {
+  "id": "geology-17",
+  "title": "Some creatures have vanished entirely, and no living record remains",
+  "body": "Cuvier established from comparative anatomy of fossil bones that many creatures preserved in rock strata had no living representatives anywhere on Earth — they were entirely extinct, contradicting both the theological assumption that God would preserve all species and the Enlightenment tendency to assume undiscovered creatures awaited in unexplored regions. His analysis showed that mammoth and mastodon bones differed too fundamentally from living elephants to be the same species, and his stratigraphic work revealed a succession of distinct faunas, each apparently ending in catastrophic 'revolutions.' Cuvier's catastrophism was later corrected by Lyell's uniformitarianism, but his core finding stood: extinction is real, common, and irreversible, and the history of life is not a continuous story but one punctuated by disappearances that permanently rearrange the world.",
+  "source": {
+    "title": "Recherches sur les ossements fossiles de quadrupèdes",
+    "author": "Georges Cuvier",
+    "year": 1812
+  },
+  "tags": [
+    "extinction",
+    "paleontology",
+    "geology",
+    "natural history"
+  ]
+}
 ]
