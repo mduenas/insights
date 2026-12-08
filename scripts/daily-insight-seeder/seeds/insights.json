@@ -20252,5 +20252,80 @@
     "geology",
     "natural history"
   ]
-}
+},
+  {
+    "id": "action-20",
+    "title": "Satisficing Over Maximizing",
+    "body": "Herbert Simon observed that real decision-makers rarely find the optimal solution—they find a satisfactory one and stop. He called this 'satisficing': setting a threshold that is good enough and accepting the first option that clears it. This isn't a failure of rationality but a rational adaptation to limited time, information, and cognitive resources. The implication is that the endless search for the best can be the enemy of the good.",
+    "source": {
+      "title": "Administrative Behavior",
+      "author": "Herbert Simon",
+      "year": 1947
+    },
+    "tags": [
+      "decision-making",
+      "rationality",
+      "strategy"
+    ]
+  },
+  {
+    "id": "rhetoric-15",
+    "title": "The Good Person Speaking Well",
+    "body": "Quintilian defined the ideal orator as 'vir bonus dicendi peritus'—a good person skilled in speaking. This was a moral argument as much as a technical one: credibility flows from character, and an audience senses whether the speaker genuinely means what they say. Skill without integrity produces persuasion that corrodes trust over time. The implication is that developing your voice as a communicator means developing yourself as a person.",
+    "source": {
+      "title": "Institutio Oratoria",
+      "author": "Quintilian",
+      "year": 95
+    },
+    "tags": [
+      "communication",
+      "ethics",
+      "character"
+    ]
+  },
+  {
+    "id": "physics-15",
+    "title": "Complementarity and the Limits of Description",
+    "body": "Niels Bohr proposed that certain physical properties—like a particle's position and momentum—are complementary: gaining precise knowledge of one necessarily blurs the other. This is not merely a measurement problem but a feature of reality itself. Bohr extended the principle beyond physics: in many domains, sharpening one description necessarily obscures another, and apparent contradictions may reflect the limits of any single viewpoint rather than contradictions in the world.",
+    "source": {
+      "title": "Atomic Theory and the Description of Nature",
+      "author": "Niels Bohr",
+      "year": 1934
+    },
+    "tags": [
+      "physics",
+      "epistemology",
+      "uncertainty"
+    ]
+  },
+  {
+    "id": "linguistics-26",
+    "title": "The Language We Use Shapes the Thoughts We Can Think",
+    "body": "Benjamin Lee Whorf argued that the structure of a language influences how its speakers perceive and categorize reality. Speakers of different languages don't just describe the world differently—they attend to different features, divide time and color and causation along different lines. While strong forms of this hypothesis remain debated, the core observation holds: the vocabulary and grammar available to us quietly constrain and direct our thinking, making some thoughts easy and others difficult to reach.",
+    "source": {
+      "title": "Language, Thought, and Reality",
+      "author": "Benjamin Lee Whorf",
+      "year": 1956
+    },
+    "tags": [
+      "language",
+      "cognition",
+      "perception"
+    ]
+  },
+  {
+    "id": "neuroscience-25",
+    "title": "Emotions as the Navigation System of Reason",
+    "body": "Antonio Damasio studied patients who had suffered damage to the prefrontal cortex and found that, despite intact intelligence and reasoning, they made ruinous decisions in everyday life. The missing piece was the ability to register somatic markers—bodily feelings that tag options as good or bad based on past experience. Emotion, Damasio concluded, is not the enemy of rational thought but its infrastructure: without emotional signals to guide attention and narrow choices, reason spins without traction.",
+    "source": {
+      "title": "Descartes' Error",
+      "author": "Antonio Damasio",
+      "year": 1994
+    },
+    "tags": [
+      "neuroscience",
+      "decision-making",
+      "emotion"
+    ]
+  }
 ]
