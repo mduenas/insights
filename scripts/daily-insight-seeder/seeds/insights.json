@@ -20327,5 +20327,80 @@
       "decision-making",
       "emotion"
     ]
+  },
+  {
+    "id": "architecture-17",
+    "title": "Every Space Carries a Pattern of Life",
+    "body": "Christopher Alexander observed that certain spatial configurations consistently evoke feelings of aliveness and comfort, while others create a deadening quality that drives people away. He catalogued 253 such patterns—from the placement of windows to the layout of a town center—each encoding centuries of accumulated wisdom about how humans inhabit space. When the right patterns converge in a building or neighborhood, people are drawn to linger and belong; when they are absent, the space feels lifeless regardless of how costly its materials.",
+    "source": {
+      "title": "A Pattern Language",
+      "author": "Christopher Alexander",
+      "year": 1977
+    },
+    "tags": [
+      "architecture",
+      "design",
+      "patterns"
+    ]
+  },
+  {
+    "id": "courage-15",
+    "title": "Creativity Begins at the Edge of Anxiety",
+    "body": "Rollo May argued that genuine creativity is not spontaneous joy but a deliberate encounter with anxiety—the anxiety of standing at the border of the unknown and committing to form something that has never existed. The creative act requires the courage to relinquish familiar certainties, because new form can only emerge after the old has been released. Without willingness to face this inner void, a person produces only rearrangements of what already exists, never true origination.",
+    "source": {
+      "title": "The Courage to Create",
+      "author": "Rollo May",
+      "year": 1975
+    },
+    "tags": [
+      "creativity",
+      "courage",
+      "psychology"
+    ]
+  },
+  {
+    "id": "geography-15",
+    "title": "Mountains and Rivers Outlast Every Ideology",
+    "body": "Tim Marshall demonstrates that the physical features of a nation—its rivers, mountain ranges, plains, and coastlines—constrain the choices available to its leaders far more persistently than any ideology or personality. Russia's drive toward buffer states stems from indefensible flatlands; China's foreign policy reflects centuries of seeking warm-water ports; Europe's democracy emerged partly from geography that made no single power able to dominate the continent indefinitely. Leaders may change, but the terrain they inherit shapes every generation's strategic choices.",
+    "source": {
+      "title": "Prisoners of Geography",
+      "author": "Tim Marshall",
+      "year": 2015
+    },
+    "tags": [
+      "geography",
+      "geopolitics",
+      "history"
+    ]
+  },
+  {
+    "id": "time-16",
+    "title": "Clocks Run Faster on the Mountain Than in the Valley",
+    "body": "Carlo Rovelli explains that Einstein's equations reveal time is not uniform across space: a clock placed on a mountain genuinely runs faster than one at sea level, because gravity warps spacetime itself. This is not a measurement error but a physical reality—the person who lives at altitude ages fractionally faster than the one on the plain below. The apparent uniformity of time is a local illusion arising from the small gravitational differences our everyday instruments cannot easily detect.",
+    "source": {
+      "title": "The Order of Time",
+      "author": "Carlo Rovelli",
+      "year": 2018
+    },
+    "tags": [
+      "physics",
+      "time",
+      "science"
+    ]
+  },
+  {
+    "id": "design-15",
+    "title": "Every Mark on the Page Must Earn Its Place",
+    "body": "Edward Tufte's central principle of data visualization is that the ratio of ink devoted to actual data versus everything else should be maximized. Every gridline, border, shadow, and decorative element that does not convey information competes with the signal it was meant to illuminate. Erasing non-data ink and revising what remains to be as direct as possible reveals the underlying pattern more clearly than any technique of embellishment ever can.",
+    "source": {
+      "title": "The Visual Display of Quantitative Information",
+      "author": "Edward R. Tufte",
+      "year": 1983
+    },
+    "tags": [
+      "design",
+      "data",
+      "visualization"
+    ]
   }
 ]
