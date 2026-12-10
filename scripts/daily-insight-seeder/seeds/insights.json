@@ -20402,5 +20402,80 @@
       "data",
       "visualization"
     ]
+  },
+  {
+    "id": "mathematics-45",
+    "title": "Mathematical Truth Is Negotiated, Not Simply Discovered",
+    "body": "Imre Lakatos showed through a close reading of the history of Euler's polyhedron formula (V - E + F = 2) that mathematical knowledge does not accumulate by infallible proofs but through a dialectic of conjectures, counterexamples, and refined concepts. Each apparent exception forced mathematicians to sharpen their definitions of what a polyhedron is, until proof and concept evolved together. This means that mathematical rigor is not a starting point but an achievement — something wrested from dialogue between ideas and the cases that challenge them.",
+    "source": {
+      "title": "Proofs and Refutations",
+      "author": "Imre Lakatos",
+      "year": 1976
+    },
+    "tags": [
+      "mathematics",
+      "epistemology",
+      "learning"
+    ]
+  },
+  {
+    "id": "economics-65",
+    "title": "Animal Spirits Drive Investment More Than Calculation",
+    "body": "Keynes argued that most economic action rests not on precise calculation of expected returns but on a 'spontaneous urge to action rather than inaction'—what he called animal spirits. When the future is genuinely uncertain, optimism and confidence, not expected utility maximization, determine whether entrepreneurs hire, build, and take risks. This made market economies inherently prone to swings of collective mood that no individual actor could fully control, and it undermined the assumption that rational expectations alone could stabilize them.",
+    "source": {
+      "title": "The General Theory of Employment, Interest and Money",
+      "author": "John Maynard Keynes",
+      "year": 1936
+    },
+    "tags": [
+      "economics",
+      "decision-making",
+      "psychology"
+    ]
+  },
+  {
+    "id": "leadership-30",
+    "title": "Adaptive Challenges Cannot Be Solved with Technical Fixes",
+    "body": "Ronald Heifetz drew a sharp distinction between technical problems — those with known solutions that experts can apply — and adaptive challenges, which require people to change their values, habits, and ways of working. Applying a technical fix to an adaptive problem creates the illusion of progress while the real difficulty remains untouched. Genuine leadership means resisting the temptation to give people the clear answer they demand and instead holding them in the productive discomfort that real learning and change require.",
+    "source": {
+      "title": "Leadership Without Easy Answers",
+      "author": "Ronald Heifetz",
+      "year": 1994
+    },
+    "tags": [
+      "leadership",
+      "change",
+      "problem-solving"
+    ]
+  },
+  {
+    "id": "creativity-34",
+    "title": "Creativity Requires Confronting Anxiety, Not Avoiding It",
+    "body": "Rollo May argued that the creative act does not arise from freedom from anxiety but from the courage to engage it directly. The blank canvas, the unwritten page, and the untested idea all provoke existential unease — a confrontation with possibility and nothingness simultaneously. Artists and thinkers who suppress this anxiety produce only imitative work; those who move through it, treating uncertainty as the medium itself rather than an obstacle, find the originality that the discomfort was guarding.",
+    "source": {
+      "title": "The Courage to Create",
+      "author": "Rollo May",
+      "year": 1975
+    },
+    "tags": [
+      "creativity",
+      "anxiety",
+      "courage"
+    ]
+  },
+  {
+    "id": "biology-44",
+    "title": "Every Cell in Your Body Is a Colony",
+    "body": "Lewis Thomas described mitochondria as ancient free-living bacteria that entered into an intimate partnership with the ancestors of our cells over a billion years ago — and never left. They still carry their own DNA, divide on their own schedule, and die by their own logic, making each of us a walking collaboration between at least two ancient lineages. This reframes the individual organism not as a singular unit but as a community, an insight that has shaped modern thinking about evolution, symbiosis, and the blurry boundaries of biological selfhood.",
+    "source": {
+      "title": "The Lives of a Cell",
+      "author": "Lewis Thomas",
+      "year": 1974
+    },
+    "tags": [
+      "biology",
+      "evolution",
+      "symbiosis"
+    ]
   }
 ]
