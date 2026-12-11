@@ -20477,5 +20477,80 @@
       "evolution",
       "symbiosis"
     ]
+  },
+  {
+    "id": "chemistry-11",
+    "title": "Far from Equilibrium: Where Order Emerges",
+    "body": "Ilya Prigogine and Isabelle Stengers showed that complex, ordered structures—from chemical clocks to living cells—do not arise despite being far from equilibrium but because of it. When a system is pushed far enough from rest, fluctuations can spontaneously organize into stable, self-maintaining patterns called dissipative structures. This overturns the intuition that disorder only grows: in open systems that exchange energy with their environment, dissipation itself becomes the engine of organization and complexity.",
+    "source": {
+      "title": "Order Out of Chaos: Man's New Dialogue with Nature",
+      "author": "Ilya Prigogine and Isabelle Stengers",
+      "year": 1984
+    },
+    "tags": [
+      "chemistry",
+      "complexity",
+      "emergence"
+    ]
+  },
+  {
+    "id": "game-theory-16",
+    "title": "Justice as an Evolved Equilibrium",
+    "body": "Ken Binmore argued that concepts of fairness and justice are not abstract moral ideals derived from pure reason, but equilibria that emerged because they proved stable in the repeated games of social life. When people bargain and cooperate over time, norms that feel fair tend to persist—not because they are written into the nature of things, but because deviating from them is costly and coordination around them benefits everyone. Social contracts are, in this view, game-theoretic solutions that culture and evolution settled on because they work.",
+    "source": {
+      "title": "Game Theory and the Social Contract, Vol. 1: Playing Fair",
+      "author": "Ken Binmore",
+      "year": 1994
+    },
+    "tags": [
+      "game-theory",
+      "ethics",
+      "evolution"
+    ]
+  },
+  {
+    "id": "architecture-18",
+    "title": "Legibility: How Environments Become Navigable",
+    "body": "Kevin Lynch found that people navigate cities not by following maps but by building mental images composed of five elements: paths, edges, districts, nodes, and landmarks. A legible city—one where these elements are distinct, clearly structured, and mutually reinforcing—gives its inhabitants confidence, orientation, and a felt sense of belonging. Lynch's principle extends beyond urban design: any complex environment, from an organization to a codebase, becomes manageable when it offers clear structure, memorable reference points, and coherent wayfinding at every scale.",
+    "source": {
+      "title": "The Image of the City",
+      "author": "Kevin Lynch",
+      "year": 1960
+    },
+    "tags": [
+      "architecture",
+      "navigation",
+      "design"
+    ]
+  },
+  {
+    "id": "memory-14",
+    "title": "Memory Is Never Purely Individual",
+    "body": "Maurice Halbwachs argued that even our most private recollections are shaped by the social frameworks—language, relationships, shared calendars, and group narratives—that we absorbed from the communities we belong to. We remember as members of families, religions, nations, and professions; when those communities fragment or disappear, the memories they organized tend to fade with them. What we can recall, and how we recall it, is inseparable from who we stand among.",
+    "source": {
+      "title": "On Collective Memory",
+      "author": "Maurice Halbwachs",
+      "year": 1950
+    },
+    "tags": [
+      "memory",
+      "sociology",
+      "identity"
+    ]
+  },
+  {
+    "id": "music-30",
+    "title": "Music as the Symbol of Felt Life",
+    "body": "Susanne Langer proposed that music is a presentational symbol—not a language that describes emotions or points to external things, but a form that directly presents the structure of lived inner experience: how feeling swells and ebbs, quickens and resolves, holds tension and releases it. Unlike discursive language, which builds meaning through sequences of defined terms, music conveys the shape of consciousness itself, rendering accessible what cannot be said but can be heard. This is why music feels simultaneously personal and universal.",
+    "source": {
+      "title": "Philosophy in a New Key: A Study in the Symbolism of Reason, Rite, and Art",
+      "author": "Susanne Langer",
+      "year": 1942
+    },
+    "tags": [
+      "music",
+      "aesthetics",
+      "philosophy"
+    ]
   }
 ]
