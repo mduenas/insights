@@ -20553,4 +20553,80 @@
       "philosophy"
     ]
   }
+,
+  {
+    "id": "rhetoric-16",
+    "title": "Rhetoric Works Through the Whole Person",
+    "body": "George Campbell argued that effective rhetoric does not simply present arguments to the intellect but must engage the full range of human faculties—understanding, imagination, passions, and will—in a coordinated appeal. A purely logical case may convince the mind without moving the person to act; a purely emotional one may excite feeling without producing informed judgment. By mapping rhetoric onto faculty psychology, Campbell gave a systematic account of why persuasion that lasts requires all these dimensions to work together, and why a speaker who ignores any one of them tends to fail.",
+    "source": {
+      "title": "The Philosophy of Rhetoric",
+      "author": "George Campbell",
+      "year": 1776
+    },
+    "tags": [
+      "rhetoric",
+      "persuasion",
+      "communication"
+    ]
+  },
+  {
+    "id": "geology-18",
+    "title": "The Continents Are Wanderers",
+    "body": "Alfred Wegener observed that the coastlines of South America and Africa fit together like puzzle pieces, that identical fossil species appeared on continents now separated by vast oceans, and that ancient climate indicators such as coal beds and glacial scratches were wildly inconsistent with the current positions of landmasses. From this he proposed continental drift: the idea that today’s continents are the broken fragments of a single supercontinent, Pangaea, that slowly drifted apart. Though mocked during his lifetime, Wegener’s hypothesis was vindicated by plate tectonics decades later, transforming geology into a dynamic science of moving surfaces.",
+    "source": {
+      "title": "The Origin of Continents and Oceans",
+      "author": "Alfred Wegener",
+      "year": 1915
+    },
+    "tags": [
+      "geology",
+      "discovery",
+      "paradigm-shift"
+    ]
+  },
+  {
+    "id": "medicine-17",
+    "title": "Disease Lives in Cells",
+    "body": "Rudolf Virchow declared that the cell is the fundamental unit not only of life but of pathology: every disease, he argued, is ultimately a disruption of cellular function, and the physician’s task is to trace illness to its cellular roots. His formulation ‘omnis cellula e cellula’—every cell arises from a pre-existing cell—demolished the theory of spontaneous generation in medicine and placed pathology on a microscopic, empirical footing. This cellular doctrine redirected medical research from organs and humors to the processes inside individual cells, laying the conceptual groundwork for modern oncology, immunology, and pharmacology.",
+    "source": {
+      "title": "Cellular Pathology",
+      "author": "Rudolf Virchow",
+      "year": 1858
+    },
+    "tags": [
+      "medicine",
+      "biology",
+      "pathology"
+    ]
+  },
+  {
+    "id": "statistics-21",
+    "title": "Excellence Tends Toward the Average",
+    "body": "Francis Galton discovered regression to the mean while studying the heights of parents and their adult children: unusually tall parents tended to have children taller than average but shorter than themselves, and unusually short parents tended to have children shorter than average but taller than themselves. The phenomenon is general—extreme measurements in any direction tend to be followed by less extreme ones on a subsequent occasion—and is caused not by any force pulling things toward mediocrity but by the mathematics of chance. Failing to understand regression to the mean leads to systematic errors: attributing improvement after a bad outcome to an intervention that did nothing, or crediting punishment for a performance that would have improved on its own.",
+    "source": {
+      "title": "Natural Inheritance",
+      "author": "Francis Galton",
+      "year": 1889
+    },
+    "tags": [
+      "statistics",
+      "probability",
+      "decision-making"
+    ]
+  },
+  {
+    "id": "physics-16",
+    "title": "The Observer Cannot Stand Apart",
+    "body": "Werner Heisenberg’s uncertainty principle established that the more precisely one determines the position of a particle, the less precisely its momentum can be known—and vice versa—not as a limitation of instruments but as a fundamental feature of nature. In his later philosophical reflections, Heisenberg drew the deeper implication: quantum mechanics dissolves the classical assumption of a detached observer studying a world that proceeds undisturbed. The act of measurement participates in creating the result, and the boundary between subject and object is not a fixed wall but a shifting negotiation. This insight has echoed from physics into philosophy, biology, and social science wherever the problem of objectivity arises.",
+    "source": {
+      "title": "Physics and Philosophy: The Revolution in Modern Science",
+      "author": "Werner Heisenberg",
+      "year": 1958
+    },
+    "tags": [
+      "physics",
+      "philosophy",
+      "uncertainty"
+    ]
+  }
 ]
