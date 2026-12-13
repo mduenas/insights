@@ -6,10 +6,25 @@ plugins {
     alias(libs.plugins.androidApplication)
     alias(libs.plugins.composeMultiplatform)
     alias(libs.plugins.composeCompiler)
-    alias(libs.plugins.googleServices)
-    alias(libs.plugins.firebaseCrashlytics)
     alias(libs.plugins.kotlinSerialization)
     alias(libs.plugins.sqldelight)
+}
+
+// google-services.json is gitignored and not in the repo, so a clean checkout (such as CI)
+// has no copy. Apply the Google Services and Crashlytics Gradle plugins only when the file is present.
+// With it present, builds behave as before; without it, the Android app still builds and
+// its unit tests run, just with no Firebase config.
+val hasGoogleServicesConfig = listOf(
+    "google-services.json",
+    "src/google-services.json",
+    "src/debug/google-services.json",
+    "src/release/google-services.json",
+).any { file(it).exists() }
+if (hasGoogleServicesConfig) {
+    apply(plugin = libs.plugins.googleServices.get().pluginId)
+    apply(plugin = libs.plugins.firebaseCrashlytics.get().pluginId)
+} else {
+    logger.warn("composeApp: google-services.json not found; Google Services and Crashlytics Gradle plugins not applied.")
 }
 
 // Version from root version.properties (CI can override -PversionCode / -PversionName)
@@ -116,11 +131,16 @@ android {
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     signingConfigs {
-        create("release") {
-            storeFile = file(localProps["signing.keystore"] as String)
-            storePassword = localProps["signing.storePassword"] as String
-            keyAlias = localProps["signing.keyAlias"] as String
-            keyPassword = localProps["signing.keyPassword"] as String
+        // local.properties holds the signing keys and is not in the repo. Without it
+        // (a clean checkout or CI) there is no release signing config, and debug builds
+        // and unit tests still run.
+        if (localProps["signing.keystore"] != null) {
+            create("release") {
+                storeFile = file(localProps["signing.keystore"] as String)
+                storePassword = localProps["signing.storePassword"] as String
+                keyAlias = localProps["signing.keyAlias"] as String
+                keyPassword = localProps["signing.keyPassword"] as String
+            }
         }
     }
 
@@ -149,7 +169,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.getByName("release")
+            signingConfig = signingConfigs.findByName("release")
         }
     }
     compileOptions {
