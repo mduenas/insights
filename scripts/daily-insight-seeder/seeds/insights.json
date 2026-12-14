@@ -20552,6 +20552,86 @@
       "aesthetics",
       "philosophy"
     ]
+  },
+  {
+      "id": "game-theory-17",
+      "title": "The Dominant Strategy Trap",
+      "body": "A dominant strategy is one that yields the best result no matter what your opponent does—yet when everyone follows their own dominant strategy, the collective outcome can be worse for all than if each had chosen differently. The Prisoner's Dilemma is the paradigm case: mutual silence would leave both free, but the logic of self-protection drives both to confess. Recognizing this trap is the first step to escaping it, through credible commitments, side payments, or redesigning the incentive structure itself.",
+      "source": {
+          "title": "Thinking Strategically: The Competitive Edge in Business, Politics, and Everyday Life",
+          "author": "Avinash Dixit and Barry Nalebuff",
+          "year": 1991
+      },
+      "tags": [
+          "game theory",
+          "strategy",
+          "decision-making",
+          "cooperation"
+      ]
+  },
+  {
+      "id": "communication-15",
+      "title": "Report Talk vs. Rapport Talk",
+      "body": "Deborah Tannen observed that conversations serve two fundamentally different purposes she called report talk and rapport talk. Report talk treats language as a vehicle for transmitting accurate information, establishing status, and demonstrating competence. Rapport talk uses language to build connection, signal solidarity, and negotiate relationships. When two people operate in different modes—one trying to solve a problem efficiently, the other trying to feel heard—neither gets what they need, and both feel misunderstood despite using the same words.",
+      "source": {
+          "title": "You Just Don't Understand: Women and Men in Conversation",
+          "author": "Deborah Tannen",
+          "year": 1990
+      },
+      "tags": [
+          "communication",
+          "relationships",
+          "language",
+          "social-dynamics"
+      ]
+  },
+  {
+      "id": "time-17",
+      "title": "The Present Is Not Fundamental",
+      "body": "In fundamental physics, the equations of motion work equally well forward and backward in time—there is no intrinsic direction, and no universal 'now' exists across distant regions of the universe. The feeling that time flows, and that the present is special, emerges from the thermodynamics of large systems: in a world where entropy happens to be low in the past and rising toward the future, we naturally experience that gradient as the passage of time. What we call 'the present' is a feature of our scale of existence, not of the universe's deep structure.",
+      "source": {
+          "title": "The Order of Time",
+          "author": "Carlo Rovelli",
+          "year": 2017
+      },
+      "tags": [
+          "physics",
+          "time",
+          "thermodynamics",
+          "philosophy of science"
+      ]
+  },
+  {
+      "id": "action-21",
+      "title": "Fortune Rewards the Prepared",
+      "body": "Machiavelli held that fortune governs perhaps half of what happens to us, but the other half belongs to those who possess virtù—the qualities of decisiveness, adaptability, and disciplined energy that allow them to shape events rather than merely suffer them. He likened fortune to a flooding river: those who have built embankments ahead of time can survive the surge, while those who have not are simply swept away. The lesson is not fatalistic but strategic: prepare vigorously during calm periods so that when fortune turns hostile, you have something to resist it with.",
+      "source": {
+          "title": "The Prince",
+          "author": "Niccolò Machiavelli",
+          "year": 1532
+      },
+      "tags": [
+          "leadership",
+          "strategy",
+          "resilience",
+          "history"
+      ]
+  },
+  {
+      "id": "values-17",
+      "title": "The Impartial Spectator Within",
+      "body": "In The Theory of Moral Sentiments, Adam Smith argued that we develop moral judgment by learning to see ourselves through the eyes of an impartial spectator—an imagined, well-informed observer who sympathizes with everyone involved in a situation, including those we have harmed or ignored. This internalized judge is not a mere mirror of social approval; it can condemn what others praise and vindicate what others blame. The capacity to invoke it, and to be corrected by it, is what Smith considered the foundation of genuine conscience.",
+      "source": {
+          "title": "The Theory of Moral Sentiments",
+          "author": "Adam Smith",
+          "year": 1759
+      },
+      "tags": [
+          "ethics",
+          "philosophy",
+          "psychology",
+          "moral philosophy"
+      ]
   }
 ,
   {
