@@ -20785,4 +20785,80 @@
       "spirituality"
     ]
   }
+,
+{
+  "id": "mathematics-46",
+  "title": "Look Back: The Method Outlives the Answer",
+  "body": "George Polya observed that after solving a mathematical problem, the most valuable step—the one most often skipped—is to look back and examine the solution: how was it found, what was the key move, could it be done differently? Answers perish when the problem is solved; methods survive to be used on the next problem. By cultivating the habit of retrospection after success, students transform individual solutions into transferable heuristics. The same discipline applies far beyond mathematics: understanding why something worked is what turns a result into a capability.",
+  "source": {
+    "title": "How to Solve It",
+    "author": "George Polya",
+    "year": 1945
+  },
+  "tags": [
+    "mathematics",
+    "problem-solving",
+    "learning"
+  ]
+},
+{
+  "id": "economics-66",
+  "title": "Waste Signals Worth",
+  "body": "Thorstein Veblen argued that in a society where people cannot directly observe one another's wealth, conspicuous consumption and conspicuous leisure serve as costly signals of social standing. The deliberate waste of time, money, and effort—in elaborate dress, impractical furnishings, or purposeless refinements—communicates precisely because it is wasteful: only those with genuine surplus can afford to destroy value publicly. Much of what passes for taste, culture, and prestige is not an expression of genuine preference but a competitive display rooted in the need to be seen as a person of means. Recognizing this dynamic in everyday choices is uncomfortable precisely because it is accurate.",
+  "source": {
+    "title": "The Theory of the Leisure Class",
+    "author": "Thorstein Veblen",
+    "year": 1899
+  },
+  "tags": [
+    "economics",
+    "sociology",
+    "status"
+  ]
+},
+{
+  "id": "creativity-35",
+  "title": "Every Insight Is a Collision Between Worlds",
+  "body": "Arthur Koestler proposed that all creative acts—whether a joke, a scientific discovery, or a work of art—share a single underlying structure he called bisociation: the sudden connection of two previously unrelated matrices of thought. When a punchline applies the logic of one context to material from another, it produces laughter; when a scientist sees that two disparate phenomena follow the same law, it produces insight; when a poet finds the precise metaphor, it produces the shock of recognition. The creative act does not emerge from depth within a single domain but from the unexpected bridge between domains. Cultivating creativity means widening the range of frames available to collide.",
+  "source": {
+    "title": "The Act of Creation",
+    "author": "Arthur Koestler",
+    "year": 1964
+  },
+  "tags": [
+    "creativity",
+    "innovation",
+    "thinking"
+  ]
+},
+{
+  "id": "science-64",
+  "title": "Cooperation Is an Evolutionary Force",
+  "body": "Lynn Margulis revived and rigorously defended the theory of endosymbiosis: the proposal that the mitochondria in every cell of every animal on Earth were once free-living bacteria that entered into permanent partnership with ancestral cells rather than being consumed by them. When she first submitted this thesis in 1967 it was rejected by fifteen journals; when the evidence of shared DNA vindicated it, the theory reshaped evolutionary biology by showing that cooperation, not only competition, drives major transitions in life. The boundary between self and other at the cellular level is a historical artifact—what appears to be one organism is often the product of ancient collaboration.",
+  "source": {
+    "title": "Symbiosis in Cell Evolution",
+    "author": "Lynn Margulis",
+    "year": 1981
+  },
+  "tags": [
+    "science",
+    "biology",
+    "evolution"
+  ]
+},
+{
+  "id": "leadership-31",
+  "title": "Authority Is Granted by Those Who Follow",
+  "body": "Chester Barnard argued that authority in organizations does not flow from the top down but is granted from the bottom up: an instruction carries authority only when the person receiving it understands it, believes it compatible with the organization's purpose, believes it consistent with their own interests, and is mentally and physically able to comply. A manager who issues commands that are ignored discovers that formal rank confers no real power; genuine authority is a relationship of consent, not a property of a title. Barnard's inversion—seeing authority as something subordinates grant rather than superiors possess—transformed management theory and explains why organizations with identical org charts can function so differently.",
+  "source": {
+    "title": "The Functions of the Executive",
+    "author": "Chester Barnard",
+    "year": 1938
+  },
+  "tags": [
+    "leadership",
+    "management",
+    "organizations"
+  ]
+}
 ]
