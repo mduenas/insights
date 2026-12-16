@@ -20860,5 +20860,80 @@
     "management",
     "organizations"
   ]
-}
+},
+  {
+    "id": "economics-67",
+    "title": "Population Always Presses Against Its Limits",
+    "body": "Malthus argued in his landmark essay that human population, when unchecked, grows geometrically while food production can grow only arithmetically, producing a gap that is closed by misery, disease, famine, or moral restraint. He called these forces the positive and preventive checks on population, recognizing that the gap is perpetually negotiated by pressure and suffering rather than permanently resolved. Though subsequent history has complicated his precise predictions through the agricultural and industrial revolutions, his structural insight—that living systems tend to expand until they encounter binding constraints—remains a foundational lens in ecology, economics, and sustainability thinking. The uncomfortable implication is that prosperity itself generates the conditions for its own limitation.",
+    "source": {
+      "title": "An Essay on the Principle of Population",
+      "author": "Thomas Robert Malthus",
+      "year": 1798
+    },
+    "tags": [
+      "economics",
+      "ecology",
+      "sustainability"
+    ]
+  },
+  {
+    "id": "design-16",
+    "title": "Prescriptive Technologies Fragment Skill and Agency",
+    "body": "Ursula Franklin distinguished between holistic technologies—where the practitioner controls the entire process, as a potter shapes clay—and prescriptive technologies, where tasks are broken into steps managed by a division of labour, leaving each worker with only a fragment of the whole. Modern industrial and digital systems are overwhelmingly prescriptive: they produce consistency and scalability, but at the cost of workers' agency, judgment, and experience of meaningful work. Franklin argued that because we design our technologies, we also design the kind of work and social relationships they produce; a society that chooses prescriptive technologies throughout must reckon with what that costs in human skill and self-direction. The reintegration of holistic practice—where it remains possible—is therefore a political choice as much as a design one.",
+    "source": {
+      "title": "The Real World of Technology",
+      "author": "Ursula Franklin",
+      "year": 1989
+    },
+    "tags": [
+      "design",
+      "technology",
+      "work"
+    ]
+  },
+  {
+    "id": "linguistics-27",
+    "title": "Ambiguity Is the Engine of Poetic Meaning",
+    "body": "William Empson catalogued seven distinct ways in which a single phrase can simultaneously point in multiple directions—through metaphor, context, pun, contradiction, and what he called the reader's feeling of comparative irrelevance of the author's intention. Rather than treating ambiguity as a flaw that careful writing ought to eliminate, Empson argued it is the defining characteristic of literary language and the mechanism by which poems carry more than any paraphrase can capture. When a word means two or more things at once, the reader holds those meanings together in productive tension—that experience of simultaneity is literature, not an obstacle to it. Empson's work reoriented literary criticism toward close attention to language's surplus of meaning as a resource rather than a problem.",
+    "source": {
+      "title": "Seven Types of Ambiguity",
+      "author": "William Empson",
+      "year": 1930
+    },
+    "tags": [
+      "linguistics",
+      "literature",
+      "creativity"
+    ]
+  },
+  {
+    "id": "philosophy-78",
+    "title": "Wrong Life Cannot Be Lived Rightly",
+    "body": "Theodor Adorno's most compressed aphorism—'Es gibt kein richtiges Leben im falschen'—argues that individual moral achievement is structurally constrained by the social order in which it takes place. Even the most conscientious person, acting within institutions that perpetuate exploitation or coercion, cannot escape complicity through private virtue alone; the wrong-making is built into the fabric of relations, not located only in personal failings. This does not counsel despair so much as redirect moral attention: the problem of ethics cannot be solved within existing coordinates—it requires changing the conditions themselves. Adorno wrote these aphorisms in exile during the Second World War, and their compressed bitterness registers the experience of a mind that could not locate an uncontaminated standpoint from which to reason about the good life.",
+    "source": {
+      "title": "Minima Moralia: Reflections on a Damaged Life",
+      "author": "Theodor Adorno",
+      "year": 1951
+    },
+    "tags": [
+      "philosophy",
+      "ethics",
+      "society"
+    ]
+  },
+  {
+    "id": "learning-26",
+    "title": "Exploration and Exploitation Pull Against Each Other",
+    "body": "James March identified a fundamental tension in learning: exploitation—refining and extending what you already know—and exploration—searching for new possibilities you do not yet know—each demands the same scarce resources of attention and time, and each tends to crowd the other out. Organizations and individuals that exploit too aggressively get trapped in self-reinforcing local optima; those that explore too freely never develop the competence to benefit from what they discover. The adaptive challenge is not to maximize one but to maintain a productive imbalance between them, keeping enough stability to execute while preserving enough variance to discover. March's framework has become one of the most cited ideas in organizational theory, applied to strategy, research portfolios, career design, and cognitive development alike.",
+    "source": {
+      "title": "The Ambiguities of Experience",
+      "author": "James G. March",
+      "year": 2010
+    },
+    "tags": [
+      "learning",
+      "strategy",
+      "organizations"
+    ]
+  }
 ]
