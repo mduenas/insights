@@ -20784,6 +20784,81 @@
       "attention",
       "spirituality"
     ]
+  },
+{
+    "id": "sociology-58",
+    "title": "The personal is never merely personal",
+    "body": "C. Wright Mills argued that most of what we experience as private troubles—unemployment, anxiety, the difficulty of raising children—cannot be fully understood through individual biography alone. What appears to be a personal failing is almost always shaped by impersonal forces: economic structures, historical shifts, institutional arrangements. The sociological imagination is precisely the capacity to move between intimate experience and the wider social landscape, to see personal troubles as public issues in disguise—and in doing so, to identify not just individual responses but collective ones.",
+    "source": {
+      "title": "The Sociological Imagination",
+      "author": "C. Wright Mills",
+      "year": 1959
+    },
+    "tags": [
+      "sociology",
+      "society",
+      "perspective"
+    ]
+  },
+  {
+    "id": "ecology-34",
+    "title": "Gratitude is the first act of ecological citizenship",
+    "body": "Robin Wall Kimmerer, drawing on both Potawatomi tradition and plant science, argues that the dominant culture's grammar of objecthood—treating nature as 'it' rather than 'kin'—enables extraction without reciprocity. She proposes instead a grammar of animacy, in which the living world has agency and gifts, and in which humans owe gratitude and care in return. This is not merely poetic but a practical ethical stance toward the land, water, and species on which all human flourishing depends. Receiving the gifts of the earth without acknowledgment and reciprocity, she writes, is simply taking.",
+    "source": {
+      "title": "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants",
+      "author": "Robin Wall Kimmerer",
+      "year": 2013
+    },
+    "tags": [
+      "ecology",
+      "gratitude",
+      "indigenous-knowledge"
+    ]
+  },
+  {
+    "id": "science-64",
+    "title": "Science advances one funeral at a time",
+    "body": "Max Planck observed that revolutionary scientific ideas rarely convert their opponents: rather, they gradually prevail as opponents die off and a new generation grows up for whom the new idea is simply obvious. This uncomfortable insight—that scientific communities, like all human communities, are attached to the frameworks that defined their careers—suggests that intellectual progress is never purely rational. The practical implication for anyone trying to change minds is sobering: deep paradigm shifts take decades, not arguments, and the most effective strategy is often to cultivate the next generation rather than debate the current one.",
+    "source": {
+      "title": "Scientific Autobiography and Other Papers",
+      "author": "Max Planck",
+      "year": 1949
+    },
+    "tags": [
+      "science",
+      "paradigm",
+      "change"
+    ]
+  },
+  {
+    "id": "learning-26",
+    "title": "Rewards quietly punish the drive to learn",
+    "body": "Alfie Kohn synthesized decades of research showing that offering extrinsic rewards for activities that are already intrinsically interesting reliably undermines people's desire to do those activities. Children paid to read tend to read less once payment stops; employees given bonuses for creative work tend to become less creative over time. The mechanism, well established in self-determination theory, is that rewards signal the activity is not worth doing for its own sake—why else would someone need to be bribed? The paradox is that one of the most popular tools of management and parenting may be among the most effective ways to extinguish the very motivation it aims to build.",
+    "source": {
+      "title": "Punished by Rewards: The Trouble with Gold Stars, Incentive Plans, A's, Praise, and Other Bribes",
+      "author": "Alfie Kohn",
+      "year": 1993
+    },
+    "tags": [
+      "learning",
+      "motivation",
+      "psychology"
+    ]
+  },
+  {
+    "id": "creativity-35",
+    "title": "Every creative act is a bisociation",
+    "body": "Arthur Koestler coined 'bisociation' to describe the moment when two previously unconnected frames of reference are suddenly fused into one insight. Unlike routine associations made within a single habitual matrix—a chess move, a familiar punchline—bisociation involves a collision between matrices that normally do not interact. The collision produces the characteristic 'Aha!' of discovery, the punchline of a great joke, or the metaphor that makes a poem suddenly live. What looks like genius, Koestler argued, is often the capacity to hold two incompatible frames in mind until they yield an unexpected third thing: neither of its parents, yet clearly their child.",
+    "source": {
+      "title": "The Act of Creation",
+      "author": "Arthur Koestler",
+      "year": 1964
+    },
+    "tags": [
+      "creativity",
+      "insight",
+      "cognition"
+    ]
   }
 ,
 {
