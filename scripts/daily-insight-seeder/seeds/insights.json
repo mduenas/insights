@@ -21010,5 +21010,80 @@
       "strategy",
       "organizations"
     ]
+  },
+  {
+    "id": "history-53",
+    "title": "Disease Is a Silent Actor in History",
+    "body": "Zinsser argues that epidemics such as typhus have decided campaigns, toppled empires, and shaped politics more than many generals or statesmen. Histories centered on human intention tend to overlook biological forces that quietly set the limits of what is possible. When analyzing any turning point, ask what invisible, non-human factors were at work alongside the visible decisions.",
+    "source": {
+      "title": "Rats, Lice and History",
+      "author": "Hans Zinsser",
+      "year": 1935
+    },
+    "tags": [
+      "history",
+      "epidemics",
+      "causality"
+    ]
+  },
+  {
+    "id": "biology-45",
+    "title": "Size Dictates Form",
+    "body": "Haldane showed that an animal's size determines its shape because surface area and volume scale differently. A mouse can survive a fall that would kill a horse, and large animals need elaborate lungs, guts, and circulatory systems to move enough material across their surfaces. The same logic applies to organizations and systems: what works at one scale often fails at another, so growth demands a redesign.",
+    "source": {
+      "title": "On Being the Right Size",
+      "author": "J.B.S. Haldane",
+      "year": 1926
+    },
+    "tags": [
+      "biology",
+      "scaling",
+      "design"
+    ]
+  },
+  {
+    "id": "psychology-56",
+    "title": "We Misjudge How Future Feelings Will Feel",
+    "body": "Gilbert presents research showing that people consistently overestimate how intensely and how long future events will affect their happiness, a bias called impact bias. We imagine vividly but forget that we adapt, reframe, and get distracted by everything else in life. Before making a big decision based on predicted joy or dread, ask people who have already lived it how they actually feel.",
+    "source": {
+      "title": "Stumbling on Happiness",
+      "author": "Daniel Gilbert",
+      "year": 2006
+    },
+    "tags": [
+      "psychology",
+      "decision-making",
+      "happiness"
+    ]
+  },
+  {
+    "id": "mathematics-47",
+    "title": "Abstraction Removes Detail to Reveal Structure",
+    "body": "Cheng uses everyday cooking to show that mathematical abstraction is not about complexity but about deliberately discarding irrelevant details. Once the specifics are stripped away, hidden similarities between seemingly unrelated situations become visible and reusable. Practically, when a problem feels unique, try asking what it has in common with problems you have already solved.",
+    "source": {
+      "title": "How to Bake Pi",
+      "author": "Eugenia Cheng",
+      "year": 2015
+    },
+    "tags": [
+      "mathematics",
+      "abstraction",
+      "problem-solving"
+    ]
+  },
+  {
+    "id": "creativity-36",
+    "title": "Quantity Produces Quality",
+    "body": "Bradbury urged writers to produce a great deal of work, such as a short story every week, because most of it will be flawed but the volume trains instinct and raises the odds of something excellent. Trying to make every piece perfect tends to freeze the creative process before it starts. Commit to a steady output and let the judging come later.",
+    "source": {
+      "title": "Zen in the Art of Writing",
+      "author": "Ray Bradbury",
+      "year": 1994
+    },
+    "tags": [
+      "creativity",
+      "practice",
+      "writing"
+    ]
   }
 ]
