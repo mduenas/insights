@@ -21085,5 +21085,80 @@
       "practice",
       "writing"
     ]
+  },
+  {
+    "id": "biology-46",
+    "title": "Seeing Small Reveals a Hidden World",
+    "body": "Robert Hooke's microscope drawings of fleas, cork, and mold showed that ordinary objects hold intricate structure invisible to the naked eye. He coined the term 'cell' while describing cork's honeycomb pores. The lesson reaches beyond biology: better instruments of attention, whether lenses or careful habits of observation, often reveal that familiar things are far more complex than assumed.",
+    "source": {
+      "title": "Micrographia",
+      "author": "Robert Hooke",
+      "year": 1665
+    },
+    "tags": [
+      "observation",
+      "discovery",
+      "curiosity"
+    ]
+  },
+  {
+    "id": "economics-68",
+    "title": "Economic Theory Carries Hidden Ideology",
+    "body": "Joan Robinson argued that economics is part science and part ideology, and that the two are often tangled together. Assumptions about what is natural or efficient frequently encode a view of how society ought to work. Reading any economic argument well means asking which claims are tested findings and which are value judgments in technical dress.",
+    "source": {
+      "title": "Economic Philosophy",
+      "author": "Joan Robinson",
+      "year": 1962
+    },
+    "tags": [
+      "economics",
+      "ideology",
+      "critical-thinking"
+    ]
+  },
+  {
+    "id": "history-54",
+    "title": "History Is a Dialogue Between Present and Past",
+    "body": "E.H. Carr held that historians do not simply collect facts; they select and interpret them from within their own moment. The facts become history only through the questions a present-day mind brings to them. Treating history as an ongoing conversation makes us more alert to our own biases and to why each generation rewrites the past.",
+    "source": {
+      "title": "What Is History?",
+      "author": "E.H. Carr",
+      "year": 1961
+    },
+    "tags": [
+      "history",
+      "interpretation",
+      "bias"
+    ]
+  },
+  {
+    "id": "mathematics-48",
+    "title": "Problems Are the Heart of Mathematics",
+    "body": "Paul Halmos argued that mathematics is made of problems and their solutions, not of theorems memorized or theories admired. Wrestling with a specific, hard question teaches more than passively reading finished proofs. The same applies to any craft: skill grows from struggling with concrete challenges, not from collecting abstractions.",
+    "source": {
+      "title": "I Want to Be a Mathematician",
+      "author": "Paul Halmos",
+      "year": 1985
+    },
+    "tags": [
+      "problem-solving",
+      "practice",
+      "learning"
+    ]
+  },
+  {
+    "id": "psychology-57",
+    "title": "A Secure Base Makes Exploration Possible",
+    "body": "Mary Ainsworth's observations of infants showed that children who trust a caregiver's availability explore the world more freely, returning to that base when anxious. Security is not the opposite of independence but its foundation. The same holds for adults and teams: confidence to take risks grows when a dependable source of support is close at hand.",
+    "source": {
+      "title": "Patterns of Attachment",
+      "author": "Mary Ainsworth",
+      "year": 1978
+    },
+    "tags": [
+      "attachment",
+      "security",
+      "exploration"
+    ]
   }
 ]
