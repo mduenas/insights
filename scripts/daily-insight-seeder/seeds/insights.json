@@ -21160,5 +21160,80 @@
       "security",
       "exploration"
     ]
+  },
+  {
+    "id": "economics-69",
+    "title": "Growth is not the same as development",
+    "body": "Herman Daly distinguishes growth, a quantitative increase in physical scale, from development, a qualitative improvement without necessarily consuming more. A system can keep developing after it has stopped growing, just as a person keeps maturing after reaching adult height. The practical question for any economy, company, or life is whether more is still making things better.",
+    "source": {
+      "title": "Beyond Growth",
+      "author": "Herman Daly",
+      "year": 1996
+    },
+    "tags": [
+      "economics",
+      "sustainability",
+      "systems"
+    ]
+  },
+  {
+    "id": "science-65",
+    "title": "Attack your own beliefs before others do",
+    "body": "In his Book of Optics, Ibn al-Haytham argued that the seeker of truth should treat every authority, including the great writers of the past, as a target of scrutiny rather than a source of settled answers. He insisted the seeker must also suspect their own reasoning and accept only what survives argument and experiment. It is an early and demanding statement of the habit of testing your own conclusions hardest.",
+    "source": {
+      "title": "Book of Optics",
+      "author": "Ibn al-Haytham",
+      "year": 1021
+    },
+    "tags": [
+      "science",
+      "skepticism",
+      "method"
+    ]
+  },
+  {
+    "id": "literature-71",
+    "title": "Inspiration is born of 'I don't know'",
+    "body": "In her Nobel lecture, Wislawa Szymborska observed that whatever inspiration is, it is born from a continuous 'I don't know.' She credited this small phrase with driving the work of scientists and artists who refuse to treat the world as ordinary or fully explained. Staying curious about what you do not understand is a renewable source of energy for any creative or intellectual work.",
+    "source": {
+      "title": "The Poet and the World",
+      "author": "Wislawa Szymborska",
+      "year": 1996
+    },
+    "tags": [
+      "curiosity",
+      "creativity",
+      "humility"
+    ]
+  },
+  {
+    "id": "creativity-37",
+    "title": "Follow the material rather than imposing form",
+    "body": "Anthropologist Tim Ingold argues that making is less a matter of imposing a preconceived design on inert stuff than a process of responding to the materials as they unfold. The maker works in correspondence with wood, clay, or ideas, adjusting to their grain and resistance. Practically, this means treating a project as a conversation in which the work itself tells you what to do next.",
+    "source": {
+      "title": "Making: Anthropology, Archaeology, Art and Architecture",
+      "author": "Tim Ingold",
+      "year": 2013
+    },
+    "tags": [
+      "creativity",
+      "craft",
+      "process"
+    ]
+  },
+  {
+    "id": "productivity-15",
+    "title": "Makers and managers live on different clocks",
+    "body": "Paul Graham observes that managers divide the day into one-hour slots, while makers such as programmers and writers need half-day blocks to do their best work. A single meeting in the middle of an afternoon can wreck it by splitting it into two pieces too short to be useful. If you do deep work, protect long unbroken stretches, and if you manage makers, schedule around them.",
+    "source": {
+      "title": "Maker's Schedule, Manager's Schedule",
+      "author": "Paul Graham",
+      "year": 2009
+    },
+    "tags": [
+      "productivity",
+      "focus",
+      "time"
+    ]
   }
 ]
