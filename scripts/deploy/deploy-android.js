@@ -18,7 +18,7 @@
 const { google } = require('googleapis');
 const fs = require('fs');
 const path = require('path');
-const { execSync } = require('child_process');
+const { execSync, execFileSync } = require('child_process');
 
 // ── Config ────────────────────────────────────────────────────────────────────
 
@@ -82,12 +82,18 @@ function generateReleaseNotes() {
 function buildAAB() {
   console.log('🔨 Building release AAB...');
   try {
-    execSync('./gradlew :composeApp:bundleRelease', {
+    // Per-run truststore (GRADLE_EXTRA_CA_FILE / SSL_CERT_FILE) + fail if the
+    // Crashlytics mapping upload didn't run. See scripts/lib/gradle-release-guards.sh.
+    execFileSync('bash', [
+      path.join(REPO_ROOT, 'scripts/lib/run-release-gradle.sh'),
+      ':composeApp:bundleRelease',
+      ':composeApp:uploadCrashlyticsMappingFileRelease',
+    ], {
       cwd: REPO_ROOT,
       stdio: 'inherit',
     });
   } catch {
-    console.error('❌ Gradle build failed.');
+    console.error('❌ Gradle build failed, or the Crashlytics mapping upload did not run (see above).');
     process.exit(1);
   }
 
