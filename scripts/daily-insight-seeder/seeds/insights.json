@@ -21235,5 +21235,80 @@
       "focus",
       "time"
     ]
+  },
+  {
+    "id": "architecture-19",
+    "title": "Imperfection is the mark of living work",
+    "body": "Ruskin argued that the rough, irregular carving of Gothic builders showed workers were free to think and err, while flawless mechanical precision signals a worker reduced to a tool. Demanding perfection from people tends to crush the judgment and creativity that make work worth doing. Leave room for visible human imperfection in what you build and the people who build it.",
+    "source": {
+      "title": "The Stones of Venice (The Nature of Gothic)",
+      "author": "John Ruskin",
+      "year": 1853
+    },
+    "tags": [
+      "craft",
+      "design",
+      "dignity"
+    ]
+  },
+  {
+    "id": "statistics-22",
+    "title": "Randomize, because you cannot foresee every confound",
+    "body": "Fisher showed that randomly assigning treatments protects a comparison from hidden biases you never thought to measure. Using his famous lady-tasting-tea example, he laid out how an experiment must be designed so that chance alone can be ruled out as an explanation. Before trusting a result, ask whether the groups were truly comparable and how likely luck alone would be to produce it.",
+    "source": {
+      "title": "The Design of Experiments",
+      "author": "Ronald A. Fisher",
+      "year": 1935
+    },
+    "tags": [
+      "experiments",
+      "statistics",
+      "causality"
+    ]
+  },
+  {
+    "id": "psychology-58",
+    "title": "We see patterns in randomness and believe what we wish",
+    "body": "Gilovich documents how the mind misreads random sequences as meaningful streaks and gathers evidence selectively to favor what it already hopes is true. Ambiguous or incomplete data feel convincing precisely because we fill the gaps ourselves. Counter this by asking what the missing cases look like and what evidence would change your mind.",
+    "source": {
+      "title": "How We Know What Isn't So",
+      "author": "Thomas Gilovich",
+      "year": 1991
+    },
+    "tags": [
+      "bias",
+      "reasoning",
+      "evidence"
+    ]
+  },
+  {
+    "id": "design-17",
+    "title": "Failure is the engine of better design",
+    "body": "Petroski argues that engineering advances not through flawless success but through studying how structures and objects fail. Each collapse or breakdown reveals an assumption that was wrong, and the next design improves because of it. Treat your own failures as data about hidden assumptions, and study them as carefully as you would study a success.",
+    "source": {
+      "title": "To Engineer Is Human: The Role of Failure in Successful Design",
+      "author": "Henry Petroski",
+      "year": 1985
+    },
+    "tags": [
+      "failure",
+      "engineering",
+      "learning"
+    ]
+  },
+  {
+    "id": "literature-72",
+    "title": "Idleness is part of a well-lived life",
+    "body": "In this essay Stevenson defends unhurried time, arguing that those who step back from constant busyness often notice more, learn things no schedule teaches, and offer more to others than the relentlessly occupied. He suggests that a life crammed with activity can leave little room for actually living it. Protect some unstructured hours as a deliberate part of your week rather than treating them as waste.",
+    "source": {
+      "title": "An Apology for Idlers",
+      "author": "Robert Louis Stevenson",
+      "year": 1877
+    },
+    "tags": [
+      "leisure",
+      "attention",
+      "balance"
+    ]
   }
 ]
