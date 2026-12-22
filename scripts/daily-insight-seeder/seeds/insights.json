@@ -21310,5 +21310,80 @@
       "attention",
       "balance"
     ]
+  },
+  {
+    "id": "literature-73",
+    "title": "Impermanence gives things their poignancy",
+    "body": "If we were never to vanish like dew or drift away like smoke, Kenkō wrote, life would lose its capacity to move us. The fleeting nature of blossoms, seasons and days is not a flaw in beauty but its source. Treating time as scarce makes ordinary moments worth attending to now rather than someday.",
+    "source": {
+      "title": "Essays in Idleness",
+      "author": "Kenkō",
+      "year": 1331
+    },
+    "tags": [
+      "impermanence",
+      "beauty",
+      "attention"
+    ]
+  },
+  {
+    "id": "biology-47",
+    "title": "Intuition and reason are partners",
+    "body": "Salk, who developed the polio vaccine, argued that scientific discovery needs both the intuitive leap and the disciplined test. Intuition proposes patterns that logic alone would never reach, and reason then checks, refines or discards them. Practically, trust hunches as hypotheses, but never as conclusions.",
+    "source": {
+      "title": "Anatomy of Reality: Merging of Intuition and Reason",
+      "author": "Jonas Salk",
+      "year": 1983
+    },
+    "tags": [
+      "intuition",
+      "reason",
+      "discovery"
+    ]
+  },
+  {
+    "id": "science-66",
+    "title": "Work on important problems",
+    "body": "Hamming observed that many capable scientists spend careers on questions that are tractable but trivial. He urged asking regularly what the important problems in your field are and what it would take to attack one. Doing good work requires choosing problems whose solutions would matter, and then committing to them with courage.",
+    "source": {
+      "title": "The Art of Doing Science and Engineering: Learning to Learn",
+      "author": "Richard Hamming",
+      "year": 1997
+    },
+    "tags": [
+      "priorities",
+      "research",
+      "ambition"
+    ]
+  },
+  {
+    "id": "philosophy-79",
+    "title": "Actions are intentional under a description",
+    "body": "Anscombe argued that the same physical event can be many different actions depending on how the agent describes it: moving an arm, pumping water, poisoning a household. What makes an act intentional is that the question 'Why?' has an answer for the agent under that description. Understanding your own conduct therefore means naming what you are actually doing, not only what you hope will result.",
+    "source": {
+      "title": "Intention",
+      "author": "G. E. M. Anscombe",
+      "year": 1957
+    },
+    "tags": [
+      "intention",
+      "action",
+      "self-knowledge"
+    ]
+  },
+  {
+    "id": "architecture-20",
+    "title": "Beauty lives in shadow",
+    "body": "Tanizaki contrasted Western pursuit of brightness with the Japanese aesthetic of dim rooms, lacquer and gold that reveal themselves slowly in low light. He argued that beauty is often not in objects themselves but in the patterns of light and darkness they create. For designers, restraint and what is left unlit can matter as much as what is displayed.",
+    "source": {
+      "title": "In Praise of Shadows",
+      "author": "Jun'ichirō Tanizaki",
+      "year": 1933
+    },
+    "tags": [
+      "aesthetics",
+      "design",
+      "restraint"
+    ]
   }
 ]
