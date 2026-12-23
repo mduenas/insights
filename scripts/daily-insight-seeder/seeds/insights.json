@@ -21385,5 +21385,80 @@
       "design",
       "restraint"
     ]
+  },
+  {
+    "id": "biology-48",
+    "title": "You are an ecosystem",
+    "body": "Ed Yong shows that animals, humans included, are not solitary individuals but communities shaped by trillions of microbes that digest food, train the immune system, and even influence behavior. Health is therefore less about eliminating microbes than about cultivating a balanced partnership with them. Think twice before reflexively sterilizing, and treat diet and environment as ways of tending your inner ecosystem.",
+    "source": {
+      "title": "I Contain Multitudes",
+      "author": "Ed Yong",
+      "year": 2016
+    },
+    "tags": [
+      "microbiome",
+      "health",
+      "symbiosis"
+    ]
+  },
+  {
+    "id": "mathematics-49",
+    "title": "Opaque models scale harm quietly",
+    "body": "Cathy O'Neil argues that algorithms used to score teachers, borrowers, and job applicants can encode bias and operate at scale without transparency or appeal. A model that cannot be questioned, and whose errors are never fed back into it, turns a statistical guess into an unchallengeable verdict. Before trusting or deploying a model, ask what it optimizes, who it affects, and how someone could contest its output.",
+    "source": {
+      "title": "Weapons of Math Destruction",
+      "author": "Cathy O'Neil",
+      "year": 2016
+    },
+    "tags": [
+      "algorithms",
+      "bias",
+      "accountability"
+    ]
+  },
+  {
+    "id": "economics-70",
+    "title": "Value is made together, not just captured",
+    "body": "Mariana Mazzucato argues that many breakthrough technologies, from the internet to GPS, grew from patient public investment that private firms later commercialized. Treating the state as a mere fixer of market failures overlooks its role in creating markets and taking the earliest, riskiest bets. When judging who deserves the rewards of innovation, look at the whole chain of contributors, not only the final seller.",
+    "source": {
+      "title": "The Entrepreneurial State",
+      "author": "Mariana Mazzucato",
+      "year": 2013
+    },
+    "tags": [
+      "innovation",
+      "public-investment",
+      "value"
+    ]
+  },
+  {
+    "id": "psychology-59",
+    "title": "Self-justification is the mind's default",
+    "body": "Carol Tavris and Elliot Aronson explain through cognitive dissonance that people who act against their self-image rarely admit error; they rewrite the story so the decision looks right. The more we have invested in a choice, the stronger the pull to defend it, which drives people deeper into bad decisions. Build the habit of asking what evidence would change your mind, and treat admitting a mistake early as cheaper than defending it later.",
+    "source": {
+      "title": "Mistakes Were Made (But Not by Me)",
+      "author": "Carol Tavris and Elliot Aronson",
+      "year": 2007
+    },
+    "tags": [
+      "bias",
+      "dissonance",
+      "accountability"
+    ]
+  },
+  {
+    "id": "history-55",
+    "title": "Interconnection amplifies collapse",
+    "body": "Eric Cline examines the Late Bronze Age collapse around 1177 BC, when tightly linked Mediterranean palace economies fell within a few decades. Rather than a single cause, a convergence of drought, earthquakes, invasions, and broken trade ties cascaded through dependent systems. Efficiency and interdependence bring prosperity, but they also demand redundancy and resilience against compounding shocks.",
+    "source": {
+      "title": "1177 B.C.: The Year Civilization Collapsed",
+      "author": "Eric H. Cline",
+      "year": 2014
+    },
+    "tags": [
+      "collapse",
+      "resilience",
+      "systems"
+    ]
   }
 ]
