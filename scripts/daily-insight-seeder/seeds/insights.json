@@ -21460,5 +21460,80 @@
       "resilience",
       "systems"
     ]
+  },
+  {
+    "id": "psychology-60",
+    "title": "Being wrong feels exactly like being right",
+    "body": "We rarely experience error in the moment; only afterward do we recognize we were mistaken. Until then, the feeling of certainty is indistinguishable from the feeling of being correct. Holding strong beliefs more lightly, and inviting disagreement, is the practical defense against mistakes you cannot yet feel.",
+    "source": {
+      "title": "Being Wrong: Adventures in the Margin of Error",
+      "author": "Kathryn Schulz",
+      "year": 2010
+    },
+    "tags": [
+      "error",
+      "certainty",
+      "humility"
+    ]
+  },
+  {
+    "id": "literature-74",
+    "title": "Our questions reveal our limits",
+    "body": "In Solaris, scientists confront an alien ocean and keep interpreting it through human categories, learning more about themselves than about it. Lem suggests that we seek mirrors rather than true contact with the unknown. Notice which assumptions shape your questions before trusting the answers they produce.",
+    "source": {
+      "title": "Solaris",
+      "author": "Stanisław Lem",
+      "year": 1961
+    },
+    "tags": [
+      "perspective",
+      "the-unknown",
+      "assumptions"
+    ]
+  },
+  {
+    "id": "architecture-21",
+    "title": "Space must be actively noticed",
+    "body": "Perec urges attention to the ordinary spaces we move through without seeing: the page, the bed, the room, the street. By describing them carefully, we recover what habit has made invisible. Practicing deliberate observation of everyday surroundings is a simple route to fresh ideas and gratitude.",
+    "source": {
+      "title": "Species of Spaces and Other Pieces",
+      "author": "Georges Perec",
+      "year": 1974
+    },
+    "tags": [
+      "attention",
+      "space",
+      "observation"
+    ]
+  },
+  {
+    "id": "sociology-59",
+    "title": "Communities need a third place",
+    "body": "Beyond home and work, people need informal public gathering spots where conversation is the main activity and status is left at the door. Cafés, pubs, and barbershops once knit neighborhoods together. Cultivating or simply showing up at such a place builds the casual ties that sustain wellbeing.",
+    "source": {
+      "title": "The Great Good Place",
+      "author": "Ray Oldenburg",
+      "year": 1989
+    },
+    "tags": [
+      "community",
+      "belonging",
+      "connection"
+    ]
+  },
+  {
+    "id": "creativity-38",
+    "title": "Listening is how a writer begins",
+    "body": "Welty traces her imagination to childhood habits of listening to voices, stories, and the sounds of her household. Attentive listening, she shows, comes before any craft of expression. Spend time absorbing how people actually speak and notice before trying to create.",
+    "source": {
+      "title": "One Writer's Beginnings",
+      "author": "Eudora Welty",
+      "year": 1984
+    },
+    "tags": [
+      "listening",
+      "writing",
+      "observation"
+    ]
   }
 ]
