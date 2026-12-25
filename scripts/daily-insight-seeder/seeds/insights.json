@@ -21535,5 +21535,80 @@
       "writing",
       "observation"
     ]
+  },
+  {
+    "id": "biology-49",
+    "title": "Power is built on alliances, not just strength",
+    "body": "Studying a captive chimpanzee colony, de Waal found that the alpha male's position depended on coalitions and on keeping the favor of others, not only on physical dominance. Rivals who could assemble support toppled stronger individuals. In any organization, durable influence comes from the relationships you maintain and the reconciliation you offer after conflict.",
+    "source": {
+      "title": "Chimpanzee Politics",
+      "author": "Frans de Waal",
+      "year": 1982
+    },
+    "tags": [
+      "power",
+      "coalitions",
+      "social behavior"
+    ]
+  },
+  {
+    "id": "literature-75",
+    "title": "The secret of seeing is patience and attention",
+    "body": "Dillard describes how seeing is a discipline: you must stand still, look without grasping, and let the world reveal itself. Most of what surrounds us goes unnoticed because we are hurrying toward the next thing. Practicing deliberate attention to one ordinary place can make it astonishing.",
+    "source": {
+      "title": "Pilgrim at Tinker Creek",
+      "author": "Annie Dillard",
+      "year": 1974
+    },
+    "tags": [
+      "attention",
+      "observation",
+      "nature"
+    ]
+  },
+  {
+    "id": "economics-71",
+    "title": "Commerce can tame the destructive passions",
+    "body": "Hirschman traces how thinkers before Adam Smith argued that the pursuit of material interests could restrain more dangerous passions such as glory and conquest. Ambition redirected into trade and enterprise made people more predictable and less violent. The idea is a reminder that incentives can channel human drives toward constructive ends rather than trying to suppress them.",
+    "source": {
+      "title": "The Passions and the Interests",
+      "author": "Albert O. Hirschman",
+      "year": 1977
+    },
+    "tags": [
+      "incentives",
+      "history of ideas",
+      "capitalism"
+    ]
+  },
+  {
+    "id": "mathematics-50",
+    "title": "Mathematics is the art of giving the same name to different things",
+    "body": "Poincare argued that mathematical progress comes from recognizing that seemingly different objects share one structure, so a single name and a single argument can cover them all. Good notation and good abstraction compress many cases into one. The practical lesson is to look for the pattern beneath surface differences before solving each problem separately.",
+    "source": {
+      "title": "Science and Method",
+      "author": "Henri Poincare",
+      "year": 1908
+    },
+    "tags": [
+      "abstraction",
+      "pattern recognition",
+      "problem solving"
+    ]
+  },
+  {
+    "id": "history-56",
+    "title": "Societies are shaped by cycles of cohesion and fragmentation",
+    "body": "Turchin applies quantitative methods to history and finds recurring waves in which social cooperation builds states and elite overproduction and inequality later tear them apart. Seeing these cycles does not predict specific events but exposes pressures that build slowly. Leaders and citizens can use that awareness to invest in cohesion before strain becomes crisis.",
+    "source": {
+      "title": "War and Peace and War: The Rise and Fall of Empires",
+      "author": "Peter Turchin",
+      "year": 2006
+    },
+    "tags": [
+      "cycles",
+      "empires",
+      "cooperation"
+    ]
   }
 ]
