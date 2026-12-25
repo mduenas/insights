@@ -21583,17 +21583,17 @@
   },
   {
     "id": "mathematics-50",
-    "title": "Mathematics is the art of giving the same name to different things",
-    "body": "Poincare argued that mathematical progress comes from recognizing that seemingly different objects share one structure, so a single name and a single argument can cover them all. Good notation and good abstraction compress many cases into one. The practical lesson is to look for the pattern beneath surface differences before solving each problem separately.",
+    "title": "A useful idea can be resisted because it threatens a worldview",
+    "body": "Seife traces how zero was rejected in ancient Greece because it clashed with a philosophy that had no place for the void, while Indian and later European mathematicians embraced its power. Concepts that make calculation easier can still be resisted when they unsettle deeply held beliefs. When an idea works but feels wrong, ask whether the discomfort comes from evidence or from an assumption you have not examined.",
     "source": {
-      "title": "Science and Method",
-      "author": "Henri Poincare",
-      "year": 1908
+      "title": "Zero: The Biography of a Dangerous Idea",
+      "author": "Charles Seife",
+      "year": 2000
     },
     "tags": [
-      "abstraction",
-      "pattern recognition",
-      "problem solving"
+      "paradigm shifts",
+      "resistance to change",
+      "history of mathematics"
     ]
   },
   {
