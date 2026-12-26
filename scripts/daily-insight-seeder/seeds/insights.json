@@ -21610,5 +21610,80 @@
       "empires",
       "cooperation"
     ]
+  },
+  {
+    "id": "economics-72",
+    "title": "The economy runs on one-way entropy",
+    "body": "Georgescu-Roegen argued that economic activity turns low-entropy resources into unusable waste, so the economy is not a closed circular flow but a one-way street. Growth therefore draws down a finite stock of usable energy and matter. Treat resource depletion as a real cost, not an externality.",
+    "source": {
+      "title": "The Entropy Law and the Economic Process",
+      "author": "Nicholas Georgescu-Roegen",
+      "year": 1971
+    },
+    "tags": [
+      "entropy",
+      "economics",
+      "sustainability"
+    ]
+  },
+  {
+    "id": "ecology-35",
+    "title": "Extinction is a human-scale force",
+    "body": "Kolbert reports how human activity, from habitat loss to ocean acidification and invasive species, is driving extinction rates far above background levels. Her field reporting shows that slow, cumulative pressures can matter as much as dramatic catastrophes. Notice the quiet, compounding changes in any system you depend on.",
+    "source": {
+      "title": "The Sixth Extinction: An Unnatural History",
+      "author": "Elizabeth Kolbert",
+      "year": 2014
+    },
+    "tags": [
+      "extinction",
+      "ecology",
+      "humanity"
+    ]
+  },
+  {
+    "id": "anthropology-25",
+    "title": "Humans evolved as cooperative breeders",
+    "body": "Hrdy argues that human children were raised by mothers and many 'allomothers' such as relatives and neighbors, which shaped our empathy and sociability. Our capacity to read and respond to others grew out of needing help to raise offspring. Raising anything difficult goes better with a network of shared care.",
+    "source": {
+      "title": "Mothers and Others: The Evolutionary Origins of Mutual Understanding",
+      "author": "Sarah Blaffer Hrdy",
+      "year": 2009
+    },
+    "tags": [
+      "cooperation",
+      "evolution",
+      "community"
+    ]
+  },
+  {
+    "id": "learning-27",
+    "title": "Read actively by asking questions",
+    "body": "Adler distinguishes reading for information from reading for understanding, which demands that you question the book as you go. Ask what it is about, what is being said in detail, whether it is true, and what of it matters. Marking up and arguing with a text turns passive consumption into learning.",
+    "source": {
+      "title": "How to Read a Book",
+      "author": "Mortimer J. Adler",
+      "year": 1940
+    },
+    "tags": [
+      "reading",
+      "learning",
+      "questions"
+    ]
+  },
+  {
+    "id": "science-67",
+    "title": "Practical problems drive scientific breakthroughs",
+    "body": "Sobel tells how the need to find longitude at sea pushed John Harrison to build ever more accurate clocks, solving a problem that astronomers had struggled with for centuries. A concrete, high-stakes need and a persistent outsider can beat established thinking. Define the practical problem clearly and the right tools often follow.",
+    "source": {
+      "title": "Longitude",
+      "author": "Dava Sobel",
+      "year": 1995
+    },
+    "tags": [
+      "innovation",
+      "persistence",
+      "science"
+    ]
   }
 ]
