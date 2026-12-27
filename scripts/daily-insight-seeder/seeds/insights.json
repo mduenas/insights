@@ -21685,5 +21685,80 @@
       "persistence",
       "science"
     ]
+  },
+  {
+    "id": "economics-73",
+    "title": "Firms exist because markets are not free to use",
+    "body": "Coase asked why companies exist at all if markets allocate resources efficiently, and answered that using the price system has costs: finding partners, negotiating, and enforcing contracts. A firm forms when coordinating work internally is cheaper than contracting for it each time. It is a useful test for any make-or-buy decision: compare the hidden transaction costs, not just the sticker price.",
+    "source": {
+      "title": "The Nature of the Firm",
+      "author": "Ronald Coase",
+      "year": 1937
+    },
+    "tags": [
+      "transaction-costs",
+      "firms",
+      "organization"
+    ]
+  },
+  {
+    "id": "sociology-60",
+    "title": "Stupidity is costly because it is unpredictable",
+    "body": "Cipolla's satirical essay defines a stupid person as one who causes losses to others while gaining nothing, or even losing, themselves. He argues we systematically underestimate how many such people there are and how damaging they are, because their behavior follows no rational pattern we can anticipate. The practical takeaway is to design processes and defenses that assume some share of error and carelessness in any group, rather than relying on everyone's good judgment.",
+    "source": {
+      "title": "The Basic Laws of Human Stupidity",
+      "author": "Carlo M. Cipolla",
+      "year": 1976
+    },
+    "tags": [
+      "stupidity",
+      "judgment",
+      "social-behavior"
+    ]
+  },
+  {
+    "id": "literature-76",
+    "title": "We remember moments, not days",
+    "body": "In his diary, Pavese observed that we do not remember days, we remember moments. Life's meaning is carried by a small number of vivid, concentrated experiences rather than by the steady passage of ordinary time. That suggests being deliberate about creating and noticing such moments, rather than assuming a busy schedule will leave anything behind.",
+    "source": {
+      "title": "This Business of Living (Il mestiere di vivere)",
+      "author": "Cesare Pavese",
+      "year": 1952
+    },
+    "tags": [
+      "memory",
+      "presence",
+      "meaning"
+    ]
+  },
+  {
+    "id": "design-18",
+    "title": "The usefulness of a room lies in its emptiness",
+    "body": "Okakura draws on Laozi to argue that the reality of a room is the empty space enclosed by its walls, not the walls and roof themselves. Tea ceremony aesthetics follow from this: restraint and open space let the essential thing, whether a conversation, a single flower, or a thought, come forward. In design and in daily life, deliberately leaving room is often what makes the rest useful.",
+    "source": {
+      "title": "The Book of Tea",
+      "author": "Okakura Kakuzo",
+      "year": 1906
+    },
+    "tags": [
+      "emptiness",
+      "simplicity",
+      "aesthetics"
+    ]
+  },
+  {
+    "id": "history-57",
+    "title": "Moral ideals often follow economic interests",
+    "body": "Williams argued that the British abolition of the slave trade was driven substantially by shifting economic interests, as the sugar colonies declined in profitability and industrial capitalism favored free labor and free trade, and not by humanitarian sentiment alone. The thesis remains debated, but it models a useful habit: when a moral movement succeeds, ask which material conditions made success possible. Ideals tend to win when they align with changing incentives.",
+    "source": {
+      "title": "Capitalism and Slavery",
+      "author": "Eric Williams",
+      "year": 1944
+    },
+    "tags": [
+      "incentives",
+      "abolition",
+      "economic-history"
+    ]
   }
 ]
