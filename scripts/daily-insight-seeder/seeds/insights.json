@@ -21760,5 +21760,80 @@
       "abolition",
       "economic-history"
     ]
+  },
+  {
+    "id": "systems-17",
+    "title": "Complex systems punish one-variable thinking",
+    "body": "In his experiments with simulated towns and farms, Dietrich Dörner found that people fail not from lack of intelligence but from ignoring side effects, delays, and feedback loops. They fix one problem, watch the numbers improve briefly, and then are surprised when the system lurches elsewhere. Before intervening, map how the parts influence each other and expect consequences to arrive late.",
+    "source": {
+      "title": "The Logic of Failure",
+      "author": "Dietrich Dörner",
+      "year": 1989
+    },
+    "tags": [
+      "systems-thinking",
+      "decision-making",
+      "feedback-loops"
+    ]
+  },
+  {
+    "id": "literature-77",
+    "title": "Attention is a form of love",
+    "body": "In Tove Jansson's quiet novel, a grandmother and her small granddaughter spend a summer on a Finnish island, and nearly every scene is built from close noticing of moss, storms, and each other's moods. The book suggests that a meaningful life is assembled from observed particulars rather than grand events. Slowing down enough to really look is the cheapest way to make ordinary days feel full.",
+    "source": {
+      "title": "The Summer Book",
+      "author": "Tove Jansson",
+      "year": 1972
+    },
+    "tags": [
+      "attention",
+      "presence",
+      "nature"
+    ]
+  },
+  {
+    "id": "history-58",
+    "title": "Read the past to understand the present's strangeness",
+    "body": "Kapuscinski carried Herodotus's Histories through his reporting years, finding that the ancient historian's curiosity about other peoples explained modern conflicts better than many contemporary analyses. Herodotus recorded customs and rival accounts without rushing to condemn. Meeting unfamiliar cultures with sustained curiosity, instead of an assumption of superiority, is the starting point for understanding them.",
+    "source": {
+      "title": "Travels with Herodotus",
+      "author": "Ryszard Kapuściński",
+      "year": 2004
+    },
+    "tags": [
+      "curiosity",
+      "culture",
+      "perspective"
+    ]
+  },
+  {
+    "id": "philosophy-80",
+    "title": "Expertise is skilled intuition, not rule-following",
+    "body": "Hubert Dreyfus argued that beginners follow explicit rules, but experts perceive situations holistically and respond fluidly without consciously consulting any rulebook. Skill grows through immersion and embodied practice, not just through more instructions. To improve at something that matters, seek varied real experience and feedback, and trust that fluency will eventually replace deliberate rule-checking.",
+    "source": {
+      "title": "What Computers Can't Do",
+      "author": "Hubert Dreyfus",
+      "year": 1972
+    },
+    "tags": [
+      "expertise",
+      "intuition",
+      "practice"
+    ]
+  },
+  {
+    "id": "ethics-22",
+    "title": "Duty talk needs a moral foundation",
+    "body": "G.E.M. Anscombe argued that moral concepts such as obligation lose their force once we abandon the framework that gave them meaning, and she urged philosophers to study human nature and flourishing first. The essay challenges us to ask what grounds our moral vocabulary rather than just borrowing its authority. In practice, examine why you believe you ought to act, not merely that you ought.",
+    "source": {
+      "title": "Modern Moral Philosophy",
+      "author": "G.E.M. Anscombe",
+      "year": 1958
+    },
+    "tags": [
+      "ethics",
+      "virtue",
+      "obligation"
+    ]
   }
 ]
