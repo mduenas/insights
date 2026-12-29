@@ -21835,5 +21835,80 @@
       "virtue",
       "obligation"
     ]
+  },
+  {
+    "id": "mathematics-51",
+    "title": "Algorithms inherit the biases of their makers",
+    "body": "Fry shows that algorithms are built by people, trained on human-generated data, and therefore reproduce human blind spots at scale. Their apparent objectivity can make flawed judgments harder to challenge. Treat algorithmic output as a strong input to be questioned, and keep a human accountable for the final decision.",
+    "source": {
+      "title": "Hello World: Being Human in the Age of Algorithms",
+      "author": "Hannah Fry",
+      "year": 2018
+    },
+    "tags": [
+      "algorithms",
+      "bias",
+      "judgment"
+    ]
+  },
+  {
+    "id": "literature-78",
+    "title": "Every act is a rehearsal for who you become",
+    "body": "Yourcenar's Hadrian reflects that a life is shaped less by grand design than by accumulated choices made under pressure. Power, he finds, reveals character rather than creating it. Pay attention to small decisions, because they quietly decide what kind of person you will be when the large ones arrive.",
+    "source": {
+      "title": "Memoirs of Hadrian",
+      "author": "Marguerite Yourcenar",
+      "year": 1951
+    },
+    "tags": [
+      "character",
+      "power",
+      "reflection"
+    ]
+  },
+  {
+    "id": "medicine-18",
+    "title": "Know the cause before you treat the symptom",
+    "body": "Ibn Sina organized medicine around identifying causes, observing patients carefully, and testing remedies against experience. He insisted that a physician who treats only visible signs risks missing the underlying disorder. The habit applies well beyond medicine: diagnose before you prescribe.",
+    "source": {
+      "title": "The Canon of Medicine",
+      "author": "Ibn Sina (Avicenna)",
+      "year": 1025
+    },
+    "tags": [
+      "diagnosis",
+      "causes",
+      "observation"
+    ]
+  },
+  {
+    "id": "history-59",
+    "title": "Complexity has diminishing returns",
+    "body": "Tainter argues that societies solve problems by adding layers of bureaucracy, specialization, and cost, but each added layer yields less benefit than the last. Eventually the upkeep outweighs the gains and the system becomes fragile. Organizations and individuals should periodically ask whether a new layer still pays for itself.",
+    "source": {
+      "title": "The Collapse of Complex Societies",
+      "author": "Joseph A. Tainter",
+      "year": 1988
+    },
+    "tags": [
+      "complexity",
+      "collapse",
+      "tradeoffs"
+    ]
+  },
+  {
+    "id": "psychology-61",
+    "title": "Unfinished tasks stay on your mind",
+    "body": "Zeigarnik found that people remember interrupted tasks better than completed ones, as if an open loop keeps drawing attention. This explains why half-done work nags at you and why writing down a concrete next step can quiet it. Close loops deliberately, or park them in a trusted plan.",
+    "source": {
+      "title": "On Finished and Unfinished Tasks",
+      "author": "Bluma Zeigarnik",
+      "year": 1927
+    },
+    "tags": [
+      "attention",
+      "memory",
+      "unfinished-work"
+    ]
   }
 ]
