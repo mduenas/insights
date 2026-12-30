@@ -21910,5 +21910,80 @@
       "memory",
       "unfinished-work"
     ]
+  },
+  {
+    "id": "economics-74",
+    "title": "Wealth concentrates in a predictable pattern",
+    "body": "Vilfredo Pareto studied income records across several countries and eras and found that the distribution followed a consistent mathematical shape, with a small share of people holding a large share of wealth. The regularity persisted despite changes in policy and institutions. Practically, expect imbalance in most systems, such as customers, effort and results, and focus attention on the vital few that drive outcomes.",
+    "source": {
+      "title": "Manual of Political Economy",
+      "author": "Vilfredo Pareto",
+      "year": 1906
+    },
+    "tags": [
+      "economics",
+      "distribution",
+      "prioritization"
+    ]
+  },
+  {
+    "id": "communication-16",
+    "title": "Clear writing is courteous thinking",
+    "body": "Jacques Barzun argued that plain, direct prose respects the reader by sparing them the work of decoding vague phrasing. He urged writers to know what they mean, say it in the simplest accurate words, and revise until nothing stands between idea and reader. Before sending anything important, ask whether a busy stranger could restate your point after one pass.",
+    "source": {
+      "title": "Simple & Direct: A Rhetoric for Writers",
+      "author": "Jacques Barzun",
+      "year": 1975
+    },
+    "tags": [
+      "writing",
+      "clarity",
+      "communication"
+    ]
+  },
+  {
+    "id": "history-60",
+    "title": "Ordinary certainty can vanish within a lifetime",
+    "body": "Stefan Zweig recalled how the stable, orderly Europe of his youth, with its trust in steady progress, collapsed within a few decades into war and exile. His memoir shows how easily people mistake a calm era for a permanent condition. Hold your assumptions about stability loosely, and build the adaptability and relationships that survive when the familiar order breaks.",
+    "source": {
+      "title": "The World of Yesterday",
+      "author": "Stefan Zweig",
+      "year": 1942
+    },
+    "tags": [
+      "history",
+      "change",
+      "adaptability"
+    ]
+  },
+  {
+    "id": "action-22",
+    "title": "Train until the practice becomes the principle",
+    "body": "Miyamoto Musashi wrote that mastery comes from thousands of days of repetition and thousands more of refinement, not from learning secret techniques. He insisted that the same attentiveness should apply to every craft, from the sword to daily work. Choose one skill, practice it deliberately every day, and treat each repetition as the real contest rather than a rehearsal.",
+    "source": {
+      "title": "The Book of Five Rings",
+      "author": "Miyamoto Musashi",
+      "year": 1645
+    },
+    "tags": [
+      "mastery",
+      "practice",
+      "discipline"
+    ]
+  },
+  {
+    "id": "mathematics-52",
+    "title": "Facts alone are not a science",
+    "body": "Henri Poincaré wrote that science is built from facts the way a house is built from stones, but a heap of facts is no more a science than a heap of stones is a house. Theories and hypotheses supply the structure that makes observations meaningful. When you collect data or notes, ask what organizing idea connects them, otherwise you only own a pile.",
+    "source": {
+      "title": "Science and Hypothesis",
+      "author": "Henri Poincaré",
+      "year": 1902
+    },
+    "tags": [
+      "mathematics",
+      "theory",
+      "thinking"
+    ]
   }
 ]
