@@ -21985,5 +21985,80 @@
       "theory",
       "thinking"
     ]
+  },
+  {
+    "id": "design-19",
+    "title": "Good design removes the unnecessary",
+    "body": "Bruno Munari argues that a designer should strip a problem down to its essential function and let form follow from that, rather than adding decoration or personal style. He treats design as a method of solving problems with honesty toward materials and users, not as art for its own sake. Practically, when something feels cluttered, ask which parts truly serve the purpose and remove the rest.",
+    "source": {
+      "title": "Design as Art",
+      "author": "Bruno Munari",
+      "year": 1966
+    },
+    "tags": [
+      "design",
+      "simplicity",
+      "function"
+    ]
+  },
+  {
+    "id": "economics-75",
+    "title": "Low-hanging fruit eventually runs out",
+    "body": "Tyler Cowen contends that rich economies enjoyed decades of easy gains from cheap land, mass education, and early technological breakthroughs, and that these were mistaken for permanent growth. When the easy gains are exhausted, progress requires harder, slower work and honest recognition that the slowdown is real. The lesson applies to careers and companies too: yesterday's method for fast growth may not produce tomorrow's.",
+    "source": {
+      "title": "The Great Stagnation",
+      "author": "Tyler Cowen",
+      "year": 2011
+    },
+    "tags": [
+      "growth",
+      "innovation",
+      "stagnation"
+    ]
+  },
+  {
+    "id": "literature-79",
+    "title": "Keep a list of small things that delight you",
+    "body": "Sei Shonagon filled her court diary with lists of elegant things, annoying things, and moments that make the heart beat faster. By cataloguing small pleasures and irritations with precision, she turned ordinary days into material worth savoring. The practice trains attention: noticing what delights or bothers you reveals your taste and makes daily life richer.",
+    "source": {
+      "title": "The Pillow Book",
+      "author": "Sei Shonagon",
+      "year": 1002
+    },
+    "tags": [
+      "attention",
+      "observation",
+      "delight"
+    ]
+  },
+  {
+    "id": "ecology-36",
+    "title": "Progress is not the only story worth telling",
+    "body": "Anna Tsing follows the matsutake mushroom through forests, pickers, and global markets to show how life persists in the ruins of industrial landscapes. She argues that collaboration among species and people, often unplanned and precarious, is how many ecosystems and livelihoods actually survive. Noticing these overlooked entanglements shifts attention from control and growth toward resilience and mutual dependence.",
+    "source": {
+      "title": "The Mushroom at the End of the World",
+      "author": "Anna Lowenhaupt Tsing",
+      "year": 2015
+    },
+    "tags": [
+      "ecology",
+      "collaboration",
+      "precarity"
+    ]
+  },
+  {
+    "id": "mathematics-53",
+    "title": "Higher dimensions reveal what flatland hides",
+    "body": "In Flatland, Edwin Abbott imagines two-dimensional beings who cannot comprehend a third dimension until a sphere visits them. The story shows how our assumptions about reality are limited by the dimensions we perceive and by the people who dismiss the unfamiliar. Applied to everyday thinking, it encourages seeking a vantage point beyond the current framework when a problem seems stuck.",
+    "source": {
+      "title": "Flatland: A Romance of Many Dimensions",
+      "author": "Edwin A. Abbott",
+      "year": 1884
+    },
+    "tags": [
+      "dimensions",
+      "perspective",
+      "imagination"
+    ]
   }
 ]
