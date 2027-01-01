@@ -22060,5 +22060,80 @@
       "perspective",
       "imagination"
     ]
+  },
+  {
+    "id": "neuroscience-26",
+    "title": "Attention shapes the world we get to see",
+    "body": "Iain McGilchrist argues that the brain's two hemispheres attend to the world in different ways: one narrow and focused on grasping, the other broad and alert to context. What we attend to is not neutral, because it determines what shows up as real for us. Deliberately alternating between close analysis and a wider, more receptive view helps prevent a useful tool from hardening into a distorted worldview.",
+    "source": {
+      "title": "The Master and His Emissary",
+      "author": "Iain McGilchrist",
+      "year": 2009
+    },
+    "tags": [
+      "attention",
+      "perception",
+      "balance"
+    ]
+  },
+  {
+    "id": "philosophy-81",
+    "title": "We know more than we can tell",
+    "body": "Michael Polanyi observed that much of our most valuable knowledge is tacit: we recognize a face or ride a bicycle without being able to state the rules. Skill is therefore passed on through apprenticeship and practice, not manuals alone. Anyone trying to learn or teach something deep should seek close mentorship and hands-on repetition rather than relying only on written instructions.",
+    "source": {
+      "title": "The Tacit Dimension",
+      "author": "Michael Polanyi",
+      "year": 1966
+    },
+    "tags": [
+      "knowledge",
+      "skill",
+      "mentorship"
+    ]
+  },
+  {
+    "id": "anthropology-26",
+    "title": "Cultures are selective arcs of human possibility",
+    "body": "Ruth Benedict described each culture as choosing a small segment from the great arc of possible human behaviors and building its values around it. What seems natural or obviously right in one society may be unthinkable in another. Recognizing our own habits as one selection among many makes us more curious and less judgmental when we meet different ways of living.",
+    "source": {
+      "title": "Patterns of Culture",
+      "author": "Ruth Benedict",
+      "year": 1934
+    },
+    "tags": [
+      "culture",
+      "relativism",
+      "empathy"
+    ]
+  },
+  {
+    "id": "economics-76",
+    "title": "Markets are embedded in society, not above it",
+    "body": "Karl Polanyi argued that the idea of a self-regulating market treats land, labor, and money as mere commodities, which they are not. When economic life is stripped from social protections, society tends to push back, often through turbulent political movements. Sustainable prosperity depends on designing markets that serve human communities rather than expecting communities to adapt endlessly to markets.",
+    "source": {
+      "title": "The Great Transformation",
+      "author": "Karl Polanyi",
+      "year": 1944
+    },
+    "tags": [
+      "markets",
+      "society",
+      "institutions"
+    ]
+  },
+  {
+    "id": "statistics-23",
+    "title": "Above all else, show the data",
+    "body": "Edward Tufte argues that graphical excellence means giving the viewer the greatest number of ideas in the shortest time with the least ink. Decoration, heavy gridlines, and chartjunk compete with the evidence instead of clarifying it. When presenting numbers, strip away everything that does not carry information and let the data make the argument.",
+    "source": {
+      "title": "The Visual Display of Quantitative Information",
+      "author": "Edward R. Tufte",
+      "year": 1983
+    },
+    "tags": [
+      "data",
+      "clarity",
+      "design"
+    ]
   }
 ]
