@@ -22135,5 +22135,80 @@
       "clarity",
       "design"
     ]
+  },
+  {
+    "id": "philosophy-82",
+    "title": "Reason can grow from solitude and observation",
+    "body": "In Ibn Tufayl's philosophical tale, a boy raised alone on an island works out biology, astronomy, and metaphysics purely by careful observation and reflection. The story argues that inquiry begins with attention to the world itself, before inherited doctrine arrives. In practice, it invites you to test received ideas against what you can directly see and reason out.",
+    "source": {
+      "title": "Hayy ibn Yaqzan",
+      "author": "Ibn Tufayl",
+      "year": 1175
+    },
+    "tags": [
+      "reason",
+      "observation",
+      "self-reliance"
+    ]
+  },
+  {
+    "id": "complexity-16",
+    "title": "Tiny causes can reshape distant outcomes",
+    "body": "Edward Lorenz showed that in a system like the atmosphere, minuscule differences in starting conditions can grow into wildly different futures, which limits long-range prediction. The lesson reaches beyond weather to any complex system: plans built on precise forecasts are fragile. Favor adaptability and frequent course correction over confident long-term certainty.",
+    "source": {
+      "title": "Predictability: Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas?",
+      "author": "Edward Lorenz",
+      "year": 1972
+    },
+    "tags": [
+      "chaos",
+      "prediction",
+      "systems"
+    ]
+  },
+  {
+    "id": "economics-77",
+    "title": "Judge policies by their long-run effects on everyone",
+    "body": "Henry Hazlitt argued that the art of economics lies in tracing a policy's consequences for all groups over time, not just its immediate effect on one visible group. A subsidy or rule that looks helpful in the short term may impose hidden costs elsewhere. Before backing any decision, ask who else is affected and what happens after the first round of results.",
+    "source": {
+      "title": "Economics in One Lesson",
+      "author": "Henry Hazlitt",
+      "year": 1946
+    },
+    "tags": [
+      "consequences",
+      "policy",
+      "thinking"
+    ]
+  },
+  {
+    "id": "psychology-62",
+    "title": "Comfort, not food, forms the deepest bond",
+    "body": "Harry Harlow's experiments with infant rhesus monkeys found that they clung to a soft cloth surrogate rather than a wire one that supplied milk. Affection, it turned out, grows from warm contact and security rather than from being fed alone. Caregiving, friendship, and leadership all work better when they offer reassurance and presence, not just provision.",
+    "source": {
+      "title": "The Nature of Love",
+      "author": "Harry F. Harlow",
+      "year": 1958
+    },
+    "tags": [
+      "attachment",
+      "affection",
+      "connection"
+    ]
+  },
+  {
+    "id": "values-18",
+    "title": "Leisure is a skill worth cultivating",
+    "body": "Lin Yutang wrote that a life is measured by how well we enjoy it, not only by what we accomplish, and that the unhurried appreciation of simple things is a real art. He argued that relentless busyness can hollow out a life. Deliberately protecting time for conversation, walks, and idle curiosity is a practical way to live by this idea.",
+    "source": {
+      "title": "The Importance of Living",
+      "author": "Lin Yutang",
+      "year": 1937
+    },
+    "tags": [
+      "leisure",
+      "simplicity",
+      "living-well"
+    ]
   }
 ]
